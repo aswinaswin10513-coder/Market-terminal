@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-30T10:55:35.132721+00:00",
+  "updated": "2026-12-01T03:27:30.712395+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 180.41,
-      "change_pct": -1.07,
+      "nav": 22.0397,
+      "change_pct": 1.51,
       "alert": false
     },
     {
       "name": "Nippon India Gold Savings Fund Direct Growth",
-      "nav": 50.0102,
-      "change_pct": 2.79,
-      "alert": true
+      "nav": 49.3545,
+      "change_pct": -1.31,
+      "alert": false
     },
     {
       "name": "ICICI Prudential Savings Fund Direct Growth",
@@ -23,26 +23,54 @@
   "market": [
     {
       "name": "USD / INR",
-      "price": 93.0,
-      "change_pct": 0.59,
+      "price": 92.31,
+      "change_pct": -0.74,
       "alert": false
     }
   ],
   "commodities": [],
   "news": [
     {
-      "title": "High Commission of Malaysia Organises Palm Oil Awareness Programme 2026 in New Delhi to Advance Scientific Dialogue on Malaysian Palm Oil - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeEJvQXpuMTZFSi1RNG5EZk9XWUxTdzJJZUNLSkJQckxkNmI2YmhnZ2JSdTlYZDdUZjI3cW95clBWMW5tTG9jM2lMbkZDeUk1YUpidXMwZWIwVVFLbmZyMEp6UG56TnoyWk44Z1A1MVk1dGFLUmdQMXF5WmtYUWxUVmlPNXVEUHZ4aEIyRFVlQWxHYmpVeEtad0MzV3RZdHJiVmtVVzV2LWpocXBJMm9CcVJJbkM2ZDk2Q3dQdVhDa3VxcEtZNnhyaW1SajlmclBLdUZtbzA4NXpfMzlpbDlkNzBiLWpSXzlsS2FIOEdHcG9rR0dWVEVhTGQzVlJJRGxPaC1rYi1wZlFwUnJnOW9fUVJ3cmxVd28?oc=5",
-      "domain": "ANI News",
-      "topic": "Palm oil",
-      "seendate": "20261130T104500Z"
+      "title": "IVPA Global Roundtable 2026 Opens In Hyderabad With Focus On Edible Oil Supply And Price Risk. - TRIPURA STAR NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekFtOW81VlUtaEJlYU5ZUWZTbGhoY1V0LWZXejFkOHpBd3V4aU1JTHAxTEk2RXVsV2MzRks5TWlCZlFGUHBXRnZpZXo2Z0l1QlNwTU01LUhPaE1FU0tRUUpReDVWdTJscG80RE5mdUxkQXBGVlNtVXZESlBRM0tsVUNJRUlxb3dxbTBFTFZPN09HRTFXc3h0bGNFalJ5VDd6ZUxaUXFfVU1la1RsQlRaeHZrQUlVZGphdkNaZk5TQV9Ld3JP?oc=5",
+      "domain": "TRIPURA STAR NEWS",
+      "topic": "Edible oil",
+      "seendate": "20261130T193717Z"
     },
     {
-      "title": "UAE fuel prices for December 2026 announced - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2x2WEdzMWVKNXlObzJEamgtMUUweG4ySFJkZm9UVTJ5N3ZSWG43ODA2WjJIYXMyYVpCcWNkVFBicGFxRHFMMzI3LXZ3MTlhVEo3UFQzYmNOaHBaaEIySjE1Vy1PR3NpUURMZTE2M2xzNXVrMm9kMWZGbEFwVDduQmMtSUgyZk1h?oc=5",
-      "domain": "Gulf Business",
+      "title": "IVPA Global Roundtable Focuses on Edible Oil Supply and Price Risks - Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPXzhqd1JLVWc0ZUotWFY5TzM2Wkp0QWZ2VWVmajVQMlFlMFZMLXYwcUlfR0pGaWc4UFpTQktrXzhYSTlZTjUteU9CT2xwalFBTFpqT0FWR0xfNWtiRm9WMlNIX013dUFkTDQ4U0xxWDdXWUNuV2doNkxoTHFHMzBuZG44b0REN1JvVXpOMTNnNXI0d0VnOVlnY0ZKWUVKVzZNc3NMS09IUXFQbFhOZGJGdUlKb0RvS3VZa1dmdFJDR1BoX0tYOGJMZldtMUZiZ9IB0wFBVV95cUxQblNTZ1RlSW55bDZBQzlZdHQ0Q01lY0JYbmRtVGp1MHZEd1lucGRuZVZiVGZvcjFpX2VoTnU0WEhhMGI3RXgtN0stOHVmUUZiUjhFQzlBUWFRdUcwRXl2ZEJIdGx4WjN5LXJib2RFWGNaaUNMcm50dWc4SE5hbWd1ZUNiR0dhSUhmcUxwTXI4UjNpYjhKbEV1TXdOXzBlUVFnS2QtbUhLVHhHVGxPdFhHSm1VbndUV1BRbWpIWTNyNGdlY2xLRTFZM1R6SHpHaWd1cGNv?oc=5",
+      "domain": "Deccan Chronicle",
+      "topic": "Edible oil",
+      "seendate": "20261130T184342Z"
+    },
+    {
+      "title": "Food and Fuel Inflation Puts RBI Rate Hike on the Table - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZFliSlJRUm5wbnVEZmRVTFl0b1psdjM4TlNINnZ1WVZNbEZqZ1kza2Y2Zlk0V1R0c1NNQXhHLXlES2NMTEEwM3NTeTVvbm94VEZKRU51WkdTdmE3bWJJM0VjS1dIYXNwNHNHb3k0NF9EbkJILWVmRjNaS3NNTVJnckVNeFh6TG1NaUxmQTRaWlM3WVhLOE9TeGpoRQ?oc=5",
+      "domain": "Industry Odisha",
       "topic": "Fuel",
-      "seendate": "20261130T073029Z"
+      "seendate": "20261130T180005Z"
+    },
+    {
+      "title": "Telangana agriculture minister urges investment in edible oil sector to boost self-reliance, reduce depen - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNk9BZnRodDhwT1VWRU1ybFYxTkpNeENQMGt5ajFjTFJGLTg0VmtMUUdNa2lCVXlBN0tiWDZQMm9tOHQ3NFd4TWJSUlpTRlJuV1VRTjZOQ25EdFg4dnNZbGRjRnpUTzdxYUtzZFEtelZEYlRCdXU5d29GcUdjSURCcGhXWVRucjBhVlJGQ2JJaW03TVIydzd6cWowVEI4bWM5WmM4MC1LNDRWRzBoRl9SdzFUd09zRzhHbFdUenRWVmsxdWlxb3kwZVFjZWQ3akt1ck9waGNYRTFDMkZPREFCUTJiTUhxYVl2Q2xKbVViSHlPUF9rREU4cEp0cnMwaE0tbFhqUDZIaWJ0U2tEcHdvYXNnQUEyMFN1Wi1TOEVwZ2hEcnfSAagCQVVfeXFMTmVKRW5sSkZ0ZVN1dk1kTzdYbFdPUEE5S2VZLXA3NVh3THdST1BuQ0Iwdl9UM3ZZdGI1TGZXM3Q1NWxkSThLRTFITHlaSGRScGxwbVgwQU9oTXVjQm5PeUhZM3hLLW5DZGFrbnNFNTJBaDFqVGxPTklPTy02OW1IdDNhMFBqX1ZZQ3ItdWhialFYS1dENDMxcFdyS1licWxhQzNhNHlpazhpQzlLdHVOdV9KSWZCZmhqYzdtTmM1bVJieUM3VWlxa1RNUy1fbGliYllFWkRjcklsZWpNdDBCbDhuS2JkRFBwbTdsd000SGxHcm1CeFJ5RVZpZ3JULTV2YXFLRUhxTGtqd1FObi1kS2JFdF96ZHYtVURNbF9ZWlFuZ0FGTkhqaHk?oc=5",
+      "domain": "The Times of India",
+      "topic": "Edible oil",
+      "seendate": "20261130T152700Z"
+    },
+    {
+      "title": "Palm oil prices in Malaysia decline amid high inventories in India and China - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWtxbDZ0MEFlVEZJSXk5SkxGZHVSbE8yVElnT0R4ektyeVVRZU9vczZEQkZtZGFkaFRqdXJBeDhhX1ExM2lzRkhqcjhCcXk5eG54SVJSVl9EQ1FjLXZ2Sy12N092YnZJXzdueFN6LXUyRHozZW1vbHNNTlRLLWM2Wmg0RTdOUXN0dXhWbzNYaTQ0MmFlc3NYNGZ1MTdIcEF6S3BtWlBueWtlTXUxdE92TUZ3?oc=5",
+      "domain": "УкрАгроКонсалт",
+      "topic": "Palm oil",
+      "seendate": "20261130T133040Z"
+    },
+    {
+      "title": "What Is Indonesian Palm Oil Exports? - Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWpzYm03WmJZRTUzdG82QjdpRXFWQktwS1BoQUZCbUdjajBONzZPc21xUDQ2Y3VVNDlaVEFtdmduNjFqRzIzSV9LMExmU2RUSlgta2VUSUQ3c2F5ZzQ5dUtZc2phMkdaU2w2TERRQk9KVmdNcWFNaGlIMzBHblVJLWo1cnhMZEU?oc=5",
+      "domain": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+      "topic": "Palm oil",
+      "seendate": "20261130T080752Z"
     },
     {
       "title": "Inflation: Gathering storm over Indian economy? - Onmanorama",
@@ -55,15 +83,8 @@
       "title": "Soybeans Price India, 30 Nov 2026: EUR 0.85/kg FOB - CMB News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd3ZtS1ZLZ2QwejJ3U0pqcnVENTVzU0FaRzVNUllHLVBGRUNwWTY0amR2OXFuTS1IcGptRFozN3BpOHhJbE5kUjNtREZPS3BGLTRMS1VCMFhKaGhOc2FXX2dvSXRlNTVCQTNWSVhhRW5vemJHcXpjUXh0azhTd3QzQldUaE1DYVF5ay1OWFp4VzREVTh4?oc=5",
       "domain": "CMB News",
-      "topic": "Palm oil",
+      "topic": "Edible oil",
       "seendate": "20261130T051341Z"
-    },
-    {
-      "title": "Fuel costs ground Norse Atlantic as budget airline goes bankrupt - https://www.indiagazette.com/",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTBNb2FhQ3VXcUw2WTIzZzlYZXg0VjVYM1hrUWRuX1hUS3lhLUlKSk5hNUFiM0pTRDR4dVk0UUlyNnpiVnFVRHRUalc1OWpaSnBoSTlMM2xHLU85cS1VNzBhS0ZiYjlZYkdGV3U4ZmZ5Mk1tOGZ2RjBoVUxaSlBmNFFmVnZuT0pKOHRzYUotM1JxaEU4T2JvU25aY2NiR05KT28zNmhVUG5QWko0?oc=5",
-      "domain": "https://www.indiagazette.com/",
-      "topic": "Fuel",
-      "seendate": "20261129T203200Z"
     },
     {
       "title": "Edible-oil prices remain elevated as mustard WPI reaches 213.5 - Multibagg AI",
@@ -71,13 +92,6 @@
       "domain": "Multibagg AI",
       "topic": "Edible oil",
       "seendate": "20261128T144341Z"
-    },
-    {
-      "title": "India’s edible-oil imports remained above 16 million tonnes - Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhLLUtjaW5DdDR3SXN1a2Rwek5jRURzZE02UHYwTnIyeEJBVXJjTUdsQlA4QVJQZUh1Tk5xOUFucUlmN1p5QU9LNldtMG82S1k5U3ctS2ZqRmJOSFdIdjBvSzJ0ZmN3VkZBaWVaNHRzS3U4UjlzR3pXMTU3TDlET1NSbnd2eHc3aFlKM3lWT0ZLZ3NsOTlUc1BmR01sTGJvQWl6ZTR0MzVPUXotLVBZ?oc=5",
-      "domain": "Multibagg AI",
-      "topic": "Palm oil",
-      "seendate": "20261128T143759Z"
     },
     {
       "title": "With Three Decades of Legacy in Edible Oil Industry, Vishwas Refoils & Consumer Limited Announces Rs 25.78 Crore IPO on December 3 - https://www.indiagazette.com/",
@@ -108,13 +122,6 @@
       "seendate": "20261127T151032Z"
     },
     {
-      "title": "India could increase imports of major edible oils to 18.5 mln tons - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGtKMjdDYzFsa3JoMjdfc05HWXRYSVBsbUtHRkU0QUFtV1YzcHpqbEEwWWpYNWkzMmlETjdjY2h6S3dqUjNwbTZncHNTcDVHdlhnbktLczZCeWFmaHFfcVlQUjRZNjRUTmpWQmlaNGxid1A4UXFfaDROTkpiNjZSR0tLRkM2SmhIN2N0a0U0a0JSR0lZWTg3bjhrSXp2Y1R6V2M3cA?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Palm oil",
-      "seendate": "20261127T074216Z"
-    },
-    {
       "title": "Imported Prices Drove Nearly One-Fifth of India’s October Inflation as Gold and Oil Pressures Grew - The Policy Edge",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSTB5bk9DdFFMOXdPN3hJMVMtN0lta0p6bWsxMkFTSlRmczNaQzRrTkZJbF9nRUItVTR1TUtGTlgxRHJFVVR4RmVPc1RlMDhYVU5yRWNKbFBEZVhmV0tuWU1NcERoVlZGR1F6ZVkzNjlDTVRTMnJRcHUxQVltanhIbkU5LW82R0ZhY29CdldUbW5aSUl2WU5vQVJKRkh6YjNoQjdzSlBWQlBfeVNHNjdBLVlyOVByOFhpNXA0TEo3WURvbnM?oc=5",
       "domain": "The Policy Edge",
@@ -125,29 +132,15 @@
       "title": "India's palm oil imports to stay at 9-10 lakh tonne a month as prices near bottom: Sandeep Bhan - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSy1HVXJ2TTVFeTQ4MmxrRFZzYnFqTWllYjBneW55WGVGYnZwSGF0SFFHQjFGejJCNnpHQlBkWWZkN21kMTlQR01GRy1JUWQ3dk9VU05QUWR4dF93Z1hfUHFhZmZ1TG9ld3FOeUpHQ1kyNEdBTHp0LTJROFpDQWlmX1pGRl9sRng5SExwek0xREplb3hPaWdfQ0lFNmVEWjRwdlNkblIybk03dmVoYkU4WVV5LXpWMEtBYURhZ3V3R2hMcmJUSlJTbkRBT3hjVVZndzJJ0gHYAUFVX3lxTE9fanJWNWwyNk95c2V3QzMxZlhrUkhxV2IxUjFuNmphTGsyZGhFV0p5UGRBREFUVFc1SXlpdXBqb05JR1hlS2JRYTBXRW9aa1c4UDFNcFFGbEpCWUlTc0tKeW1XYnh1X1cxTUNBeUprZlBGclZPcjBMeWROd1ZHSEVmU1didEhHMElEdUhLYWJzTHRCMlBKRW5RQ2ZjTzM3SmRfVDc2M3psR05GbFVSeHRNN2NHWG1MWWJlUzFIRGJtMlZadTFDR001MEIwblh3Zm40SmZPN09TYw?oc=5",
       "domain": "CNBC TV18",
-      "topic": "Edible oil",
-      "seendate": "20261125T100302Z"
-    },
-    {
-      "title": "China’s Surprise Soyoil Export Boom Cools as India Turns to Palm - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDlMWTB4WXNXeUY2QTBpVlNrU3o2Q3BwRE1oMXFIQmFKTUVhSV9ZcThKbmlhRU4zV005RUMzVWpJbzRFRWxXa2l2T3VNbVJFaHhIMzdrb3lfTmRsMksxb093c1piVVVxU1l5N0NPbVp3MXBGOWYxLV9MUVFoMkQtT3pkQWFLeDU4OGJIeEp6NnZ5Q05NU19uTEI2d1NpZHBlbnM1dXlVZ2VfQ1plVE5wUGFNREF3UQ?oc=5",
-      "domain": "Bloomberg.com",
       "topic": "Palm oil",
-      "seendate": "20261125T085351Z"
+      "seendate": "20261125T100302Z"
     },
     {
       "title": "India’s vegetable oil imports surge 13 % as palm oil demand accelerates - AgroSpectrum India",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkpsNUZ0ZzBtT3BqQlA1TU93NG5CWnVIeHVkNTFwTk9sSWhoaW1vc1hRODVaYWI0UDB4MWFnMGZZRWxudFl6R1Fzc0c2ZHVobnFVYVV4cUZicWV1c2JmUlNvN3VpelBnMDNCZnhLcXJENkd6N0ZaUGFZbFgyRmYxdjBtOGF5emdmNWl5Uk1qQVRBcnBQMk1IUThwRXBlWUFlcDJqN1N4bFdYamFzMzF2NWRXd1hSZWhw?oc=5",
       "domain": "AgroSpectrum India",
-      "topic": "Edible oil",
+      "topic": "Palm oil",
       "seendate": "20261125T043052Z"
-    },
-    {
-      "title": "Mustard oil prices rise in India amid declining raw material stocks - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGhYbWswZWl6OVFBZnFUbGtfa2thMGc4VHFtTkxzZkdYOXFQOC1ycVhRci1IY1ppTDI2b2FZZFBuTmt6RzNzdHFWMl80TWMzaXZDNXFla1FWb2dZbUtGT2xXVDhMVDNtWXdlS2pfM0ZSYkRRWkFEWW1XM2V3SWlYWk9Ta19Ka2V3NXBhS3k1OTh0N2ZMUVdQWXREdjdXdkJhenRzOGd3?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Edible oil",
-      "seendate": "20261124T133323Z"
     },
     {
       "title": "Petrol, diesel prices rose just 7% in India in four years versus 50-70% globally, says Hardeep Puri; but - The Times of India",
@@ -171,11 +164,25 @@
       "seendate": "20261123T042948Z"
     },
     {
-      "title": "Will Softer Palm Tariff Values Cool India's Edible Oil Costs? - ALCHEMPro",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0licGF2c0tCdHdETk5JaHpOOFQya3JvV2ZaWUFDcDZVMGU5LTRXYmZpaWpNWURKVnAzSkJDbFR6VGtkNVpqelJVX3p3SGQ3OUNnWWJfRDlZWmtRZ0F4bTBUSXZ4ZmFhTjVNWWo3T01TbC1tVUh3SjZhY3ZOQzlVRVUxVTV4X3dlMnkyX1ExbjFyWUlrd2lOYko2T29LZ0Roa2J5dHNPbXYyRFZa?oc=5",
-      "domain": "ALCHEMPro",
-      "topic": "Edible oil",
-      "seendate": "20261120T080000Z"
+      "title": "Soybean oil gains ground in India’s edible oil imports as palm oil loses share - food.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY1pyMUlxQ2FxMEZsZl9HWnV6T0o1a1BhMTJMY1FFbk1vVk9JUXNVZVdLRnY4eFNnMmpaeUxxVVdncmZLVFpuaFFZZ290d2ZnT3c4Y1pNZkRIakxkenMtdE5pUERRNEFxNHJOVFB5YWo2Sk5xZUplWkdGbmZ0WEhXVXB0SzBFMGtzX0xSanUxRkJGQktndjVxVzZTWkFKN2FTS2NTN3Jubk10TUxDWEYyUF8zSEgyRmhNNENqZjN1TzVUVjNvVWFwTUFjOUdodzIwVjRYOHlUc3B0T0diOUFJ?oc=5",
+      "domain": "food.economictimes.indiatimes.com",
+      "topic": "Palm oil",
+      "seendate": "20261119T015617Z"
+    },
+    {
+      "title": "Palm Oil Market: India’s Import Bill, Supplier Shifts and Price Risks — CMB News - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2hlVGd4b3ppTDU1QnpfRUhkcU9OM3ZuSng3MGVvaGw3MzNXUmw4RzMwYWlhUFBSbnVCMlBxVHlxN1hMZUF6a3lCUVBQWjIzVS1aSWFLeHdNSnV1QXpISnFwOVllOFlSbXRBTzZRc3hESWZ1RzNsLUZ5ZlMxci04cW9nRkc5SkEzcU1kNkh3dXJvZExac084?oc=5",
+      "domain": "CMB News",
+      "topic": "Palm oil",
+      "seendate": "20261118T084440Z"
+    },
+    {
+      "title": "India falls short of oil palm expansion target: Asian Palm Oil Alliance Chairman - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcmJZZzJlcjFfOW40RVVhYTBVZGhrd1RTU0lEaVJRbkhRZndDTHhQQ0VqdXdfMEc1WERtSGl6QzFqVGdCWFlzeWh2QUtEX1NYTVIxNzlXM0tHUnRvODFBVTI4SFJLb3Rka3d4MGllZkJxRkdzRWZsX0h5SEk1bkJUZUJaaHFFWTVvdTMwUC0ySHhQZFpCR0FJbkltUzhxaDA5TEFwVHJ6aXg3Z0xVOXl4SndUakl5Z2hCVTNfaHhYSVlwV1BJSkZfM0xybUdvSDVIaktGSzJISWpMZzRsN3ZtSnVkOWJkSVRrNlFLbjZoZ9IB9gFBVV95cUxNbmhWNk5kTmktU0N1WmhvOE1hUFh6bXYzdU50SHdMcHJKNVBwNF9qbFFEM3ZDcmNnaGE5N29iUFVoOFJBd1FlY0EwQ0xCS3RaUXA1TG10S1FudlBPN0szdzktanNoT3VvcnJZLU1MWUhwZDNkeHBIMWt4VFo3NlNRN21mY2lGSUFBWElYSTg5dzAtQ1NNYWY2TlowdUpWNVlQb2xjengzanVJU3FzS09RTFN2WG9sdTNRVE5MaHVScURUNzg1bjdmQzYtUXNoVkpTMURFTzdQbTFmb3E3QkhMRVNKN1k5M0dDTktZdHF5QjFmYl9yVmc?oc=5",
+      "domain": "BusinessLine",
+      "topic": "Palm oil",
+      "seendate": "20261116T080000Z"
     },
     {
       "title": "India raises diesel, jet fuel export levies as inflation stays elevated - Reuters",
@@ -192,24 +199,17 @@
       "seendate": "20261112T080000Z"
     },
     {
-      "title": "Biodiesel mandates bite as Indonesia loses India edible oil lead - S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObDd5RmpXWWQ2LWY0QXdSU2VjUkdYdDhvRS02Ry12c09XaEpUTG5DQzJoSUtPejluZ0ZhbER5SnBvUTBGMUptbU5FVWNqNFB6Z0RGUFJoeVRyYUpYZ3pzMW1VTFZSYTZBaG9pNEdqSk5RbWVNbUg5OXlmSWlIcWRpdFFuUE9SaThzT1UzY0xOUkNBMS1CYkhQVzYwWV8tVzZpNDRKbURMZ2M0b2xlNlJoSDJ4LURVYUtpdkNudVFydG93N2pHSVg0cW94amtyWXp2aTQ5NEpHX2dZMXI0?oc=5",
-      "domain": "S&P Global",
-      "topic": "Edible oil",
-      "seendate": "20261111T080000Z"
-    },
-    {
-      "title": "Palm oil producing countries keen on ties with India - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzNOWmRHdlFDY0VJaEZOaUQ0YVZDY2xaS2s5RUJVLU82Q3o1UENkZHQwRjdseTdYeDlRYUEwYVluaWJQRGZhZFVDbHdiTU9objhYWkU1VVo2RzVBZnRrQ3ZYdHZCUXd0MWRHOTV4REp1Z0ota1hMWWVpU0NwZEFjVF9hQXNSVVRncGZTaFVGdkNkV2lEYURObG80WEVKNWItY1Nfc1F5bUstc1ZaRWlmSjdBWVHSAbsBQVVfeXFMUGJ5MUhRY1NsSTJRZWJlUGFhWlU5eENfUE9HdWs1WTFEWEZOdGJRMjEzanZGcW1xWVhiRGlOTlp0WnN6WmxDZk1FZjN5RU8xZTVRU0JzMjRNb1NKSzYwMHZVQ1FlZHI4by1iTEF0dVRiVDljVVZEVS1Mc2hrcEZOalRTZEsyM1Q4aGFlWDRiV1lORDlmMG1idzBvcjFhdUFIUlByVTZEaWRockVObVVUUzY0alcwNG1RaVplcw?oc=5",
-      "domain": "BusinessLine",
-      "topic": "Palm oil",
-      "seendate": "20261016T070000Z"
-    },
-    {
       "title": "India eyes new palm oil sources as Indonesia, Malaysia raise biofuel blends - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWERMazl2RXE1dEJ5M0VZZGJpdXVUd3h5elJRNTZKVThJRTdtRXB4cnpGUUNqcWVHYldsOWcwUjBvRU43VjVzaXJrU1UzRmdsbWVqcGtMX20tWEVrVWVLUkhYZjljNVM5alJleGE5U3N4Wnl4Ym9nSTNUbXVyU0J4YUNGY05JYmw2YU15VTdPb0JHVi10SEJBM0k5VnlBbDNSZ1VkSFQ2V1RfVEFrYl9RMktrLXBPMHFCeEdWTjAwR0dNMVgwdDdOa0ZWbVJhQnU5SDg2cVRXdjHSAd4BQVVfeXFMTmIybVc5bUc4bW1udndiRGNnaXJuQ0tUWE9SVVZFOFFoV21pc05nelZHSVlXR1VEQ3FKTzJtV2hTRXA2dzF0Wll6UTNEbEFXV1ppa3pLT1loTlJOTW9CTUVNQUJKNkJHaDJ1MnhYVFBxLVFaMnc4aHlFQUE2aEdfamlVcGlfRW43RVpBZDF3bEgwZm9tanlWOUJMYkFRYzUyWmw1NnhNUnNjX1liOW9RWGotaVAtNHNlS2RzLXNJNFBRanhUQ24yTGJGdV9Pckp2Wnd6RUZLNFUxeDdVWlhR?oc=5",
       "domain": "Business Standard",
       "topic": "Palm oil",
+      "seendate": "20261005T070000Z"
+    },
+    {
+      "title": "Why edible oils are the worst affected by food inflation - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1Q4NGNQYmJlWWJSMXNCNkFtSEc4akNHNnZ1ZWpCYllySXZ5RG1RelhXM1NKZU50OHV0ZHI5ZkcxM3lxV3lhYnNJRXRDcnB2QTFqb05sTEtQWVhWTjlIUHAwTTBpVFZzaFIyNWIxUERYQnEtOVNoT05FVUxsdGJfVlhjaHZYeXBKdGVaQzlsUzRwZWFnVWxVbzhNUkRHMi1KU09iUVVyTFdPNkFyQVl4VDlQTznSAbsBQVVfeXFMUHczWUI4eWY4T0tJV0RQWjg5ejNCSmpRX1dMbldFU2xwa3k0MUZxMy1NT1JaYkJoeHptcDBnbmFvZFZOaXEtejZrd0dGVU9HX2tWTkRubXl0b0VOYzBmWGZXOEVuWnVWUHlEZEN0LVliZjBWTERxY0dCRDJ1Ml9OVE9hYUxlVkRTSWxTamkwbm9aSms2a0poa2ZmSmlMcHFoZzVtTmJ6dVBDMVhscGE4MDF1U0R3TUg5bVNqWQ?oc=5",
+      "domain": "The Indian Express",
+      "topic": "Edible oil",
       "seendate": "20261005T070000Z"
     },
     {
@@ -220,21 +220,19 @@
       "seendate": "20260923T070000Z"
     },
     {
-      "title": "The ‘No Palm Oil’ Pitfall - orfonline.org",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51R21renJNZXFGUHo4V1l5VjVpLTg1UGpOMlQ4QUVhdy12MHBoWnBCU2J5a0ktbG9VRUZQVEotOW8wNHE2dF8wcldYdUJDYVVJM2xra3luaERkSTlxelJIaFM1R3UwOUt4X3c?oc=5",
-      "domain": "orfonline.org",
+      "title": "India Was the World’s Largest Palm Oil Importer in 2023, UNCTAD Report Finds - The Policy Edge",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFoxZWRmTTV3OUtFQzFOT2o2MkhieVo0NWoxVzQxclFfRVd0ekxUaGs5V0haSUpjSXJRbG5ZOWxjUE4wa2x4WWlkSW5DSGRXYkpYVDg3VnNucURORUM5WUl3NzQzSUpuckt4Vi0xSS1hb09XVkFubk1hVWI1SmpPMHFhSGUya2ZvQWhUZ19RUS1uSUJfekZUWWlKYlN6ODRibDdISw?oc=5",
+      "domain": "The Policy Edge",
       "topic": "Palm oil",
-      "seendate": "20260721T070000Z"
+      "seendate": "20260822T070000Z"
     },
     {
-      "title": "Indian refiners shift to soyabean oil in May as palm oil loses price advantage - Oils & Fats International",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVI2VmlKeTQ0VUlzNkhfdFF0UHZna3UxYzY4bURtT01sOW0zbmRPQ2I5WUs3bnI0UmZvQTlvdkFiRWwyOUs1T3hIVjc0TE4xRC1RclJHelJ5VlNlZ2l2aTJqNTBnTE12YldQcXlhSmxaNm9JUEU1dVg4TlVCLU5NM04yOTVNeDhvTGQtaExQU0swWkZTWW5IRkJLWlp0QjhuZVFSUWFxVXdYQWo1Q0ZwVg?oc=5",
-      "domain": "Oils & Fats International",
-      "topic": "Palm oil",
-      "seendate": "20260603T070000Z"
+      "title": "Petrol & diesel prices hiked by Rs 3/L; CNG prices hiked in Delhi by Rs 2 | Akashvani News - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDVmREtjeEZ6UXRDZEdyZW1jMFZZellPWkpJeS10NmRuYW5WWXo0cThsQzhaTm5fX0pjVGFRN1htbnZsVGNUUnZSNHZYSlVUS083TFFSMEV1T25rLVBKN1BfVnpwUk1hdUxpLXNMOWtESk5NNjVHQk9OaTBkQWdvUXZPN21CMDZ4Y1hPdUJSYk1PeGlVR3B4Nm9BckRkblc2aU5zUlZwT04?oc=5",
+      "domain": "News On AIR",
+      "topic": "Fuel",
+      "seendate": "20260524T231817Z"
     }
   ],
-  "alerts": [
-    "Nippon India Gold Savings Fund Direct Growth: NAV +2.8%"
-  ]
+  "alerts": []
 }
