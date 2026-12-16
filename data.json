@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:17:18.617366+00:00",
+  "updated": "2026-12-16T13:04:38.334836+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
@@ -31,18 +31,46 @@
   "commodities": [],
   "news": [
     {
+      "title": "India's November crude oil imports fall to lowest since August - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
+      "domain": "Reuters",
+      "topic": "Fuel",
+      "seendate": "20261216T083339Z"
+    },
+    {
+      "title": "Food inflation stays stubborn as rice, pulses and edible oils drive India's retail price pressures - AgroSpectrum India",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFRFUzNzQU5ZczB1bGNHa0FGSDY5SWNLOU1GUDdLUWFzWmhIRlQ2cy1nTFRyNE5NXzV4d0l6RjlFZ0RaWXg3VUMxX1hjRGlRdTRhbUdfQVhPczlZWDFwNFd5MzRldzJuSzk5TzZqZEtfLWtoNnNFVmdJWlllcndPdnVsc3VuZE40T3dLMnFDbzhPT1J4UmUzQXdBck1OWkNRWlhjcHRuNGd5akdXaDhDNkJ3UXAxWGRRVXNNOTBFWnhQWUk3LUtqUnV0RVZMUUlNNlpPVFFuLVJOVzlsS3c?oc=5",
+      "domain": "AgroSpectrum India",
+      "topic": "Edible oil",
+      "seendate": "20261216T070939Z"
+    },
+    {
+      "title": "Crude oil hits 4-month low: What it means for petrol prices and inflation in India - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdLMG1scnhNYXEtSFhKM0c3SzFkdi1TaUQ3OFBqUzlRQklxTzhud1c3SF9pUlR2Rl80VVZUb29qYll4U0tPVl80QVYyWU1PLTU1NWxDbi10UE1UNzdLMEx5cWptQXEzMzFPcTRBTDJGRWs4emR1MVgxTHRWMnBXVkY3QjZLSGJzOE9tTjlMU3RsUnptSEk0cnJsTTdqLWhqWmNwUnRPUlBSRzRiLTdYUExtckw3Mi1UcjN2dE5wUl9mWVpoTHYzWXE2Mko4Z3fSAdYBQVVfeXFMTUQ5SDBiLVZSVGNndWlzTEx2WWxDdlJHU2I5cmRYUzRPT01pZzhjc3FpbFBEMnNCTHdNYlpaUzBJRXpjMkM1dlBqeEF2T2tGLUZXNGQ5NFpTOTBfRWJGbTFVN2syc3gzMDFQYVk1TTAxdDJlYVRPTERmeC1HamY5SmlwUUNTWTdTNTBiSkM3ZHo0dmpBUHVfMmRNMFIwOUdHc2k0RC1iMTk2ZXJrT1o4X0N4eWxEZkpnQkhGX0UxUWprNnRNZmQ5cENyRDhJaTY4dFFlckZuZw?oc=5",
+      "domain": "The Financial Express",
+      "topic": "Fuel",
+      "seendate": "20261216T070629Z"
+    },
+    {
+      "title": "Palm Oil Prices Steady in India, 16 Dec 2026 - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWYya0ZpTnVweUJxMGtXRHJpRXZjMW5XSzY1U3J2cWxHTGZkZl95cnhnVmRJUEF4dEJuVlVPbm5DYkpxXzd3QzVnYnk2LWNmQjVIWlc2Wi04MUVPLTJxRm1WX3FoWWkwNVp0UTZfckk4SlZkTlNkVTY2MENKRm1FczhFMWJiWEZMLWRHX01TTHBldVJrMFNRTjFuNA?oc=5",
+      "domain": "CMB News",
+      "topic": "Palm oil",
+      "seendate": "20261216T062919Z"
+    },
+    {
+      "title": "India faces edible oil oversupply and vessel unloading delays at ports - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTVxcHNnMFM4RzQ4d0xGUmthMmV1V0lmZVlhVzdoQ1lVQi1Ed3hwNlhTa2UxOFA4UVV1cFZsRkRBcEhDVHBXQXRPenVlM0I0RWdmNVBGbXNBTWFuVE1ybXZ1bDdiN2FQLWowbmRKU2NkTk9LbHc0WXp3SUxxbmhTT1E5U3VabUJLQXQ3YzFSMHJOSURINm5LdWxRcWJObi13YXRJcllqUFNLQQ?oc=5",
+      "domain": "УкрАгроКонсалт",
+      "topic": "Edible oil",
+      "seendate": "20261216T062522Z"
+    },
+    {
       "title": "Palm Oil Prices Ease in India, 16 Dec 2026: Crude Imports Rise - CMB News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BsZDFEcndVU1haTlRVM0lfeGZ5MVFtekpOeEp6Ym5nZ2MzQ3BsRGdaRjhCZ0wtQm8yZDJwby00a1A1bGpQQkktUDhfcUZRWXNCcXJnd2lIYTRKMTZlRDVSLVNUX2Q5cjNrTTYybkNkdFQzZ2E0Rnc0ZnBKXzN1dkhMS24wd3JnS3RGTnlMSDlmdDZQZFlz?oc=5",
       "domain": "CMB News",
-      "topic": "Palm oil",
-      "seendate": "20261216T054220Z"
-    },
-    {
-      "title": "Palm Oil Prices Steady in India, 16 Dec 2026: Import Shift - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbDVNX0lTM0cwT3BaQzk1Q2U0OWI3Yk9XTmNrNVoxRFpTUzdpaHZfOG9YTDJCT0JWX0lmdnFmX3hHTG9CcmFhLU5ZbS1kSzluOG0wY3NBZUxPdHFTdVpweng2YWlLUEVjNFhsZlRnbFRmckNyZFFCMDdYdXp0WEtxSEJLVVpPdWRKLTZJcg?oc=5",
-      "domain": "CMB News",
       "topic": "Edible oil",
-      "seendate": "20261216T054134Z"
+      "seendate": "20261216T054220Z"
     },
     {
       "title": "Fuel prices today: Check how much petrol, diesel cost across major cities on December 16 | Full list - Livemint",
@@ -87,11 +115,11 @@
       "seendate": "20261215T101824Z"
     },
     {
-      "title": "India Retail Inflation Rises to 6.15% in November as Food Prices Remain High - APAC Media",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CQUpPV3duOVlrSkZvSkxhRWF4RXJXcWNvM01zODNYUmFSc1M5c2xvUzJmMzFTMDJ1bXZvcEhDWGQxWUw0bHlGaERjVjFYTERGWEVaRGxhTy1OZEZPRHRYVTJsdlo3U0k0SUNEODMzTGRud2RBOVNpUTNwcDRjQQ?oc=5",
-      "domain": "APAC Media",
+      "title": "Crude Palm Oil Imports Rise 53 Percent in November as India’s Vegetable Oil Imports Decline 14 Percent - RuralVoice",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU213RjZHSTcyTVNKTHNuNlZuTWVjMDJFV0dEUDB3ZlZUT21iaWltN0tUTmVZTWNQdk5FeUNYbUU2TEdmYXA2RlpCYkJTeXpaejN2SDBBbXp3WFdaTzlKQ1ZRRzNBenZ2WVdVMk5senM5WXZFNXZJNVRIQ3N4a3MzZUd2Ql81Uk5pY1JXUXB4U1pvTHp5aXg2SE5STlh1MkpueFR1M2JMcjB4ZnBoMXdWd0xVWlZ1UFZEUU1zNlJqTk1ybnBnZVdzU1R5Tm16ejRpVmlxMm1GWdIB3AFBVV95cUxNcFh1QlNYc19lUTFzWDhNQ0syaUhnY2xrM1BOeWJPeGlzckFMSnRNa1hPS0F0cHNrUml0blc3RFdmbzVKZ2ZhMW5ydldndGFPNVk5dzBmYWd4cE1iMTlOcHYySVZSeGxyNFVfX05jTVdsMmk4Y3FPeUktS1JWQm14RFBYYmszZjhJd3FqVlRZQTM2SXhpa1lrSk1ST3dfbVZQQlNrU2RfbFdpbEtpQVhmc0JNUmNKUEpiZk16T3RrOUhFQTJCdFFQcHZzbXMyblpXUVZjQU5UVHRZeVlz?oc=5",
+      "domain": "RuralVoice",
       "topic": "Edible oil",
-      "seendate": "20261215T091205Z"
+      "seendate": "20261215T081100Z"
     },
     {
       "title": "India's edible oil imports clog ports with 50 ships waiting - NewsBytes",
@@ -129,25 +157,11 @@
       "seendate": "20261214T070857Z"
     },
     {
-      "title": "Wholesale inflation eases to 11.92% in Nov as food, fuel prices moderate - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGNKbk9SQjV4a3dCRTllTjBudF9FbnRhV3JHd2lOQWdxZEtOVGhYdWtNMEU3Sk5xckpxc0Y2OGFfa3JYd0xqcWFBYS1LenVwQXRrQXBkY0pDcUs1ajl3Rk1WRzVxd1dScWRaSUtfTzNrNWtUUjFoaVV2UnA5X2tHZUpHMmZrNnVtOUxDWHhlU2Y4V3JzWm1lUlQyYnpJemVWUUgyVUpsa3JmT1J6VVdaSjgyZW5HSHg0RG9OdjlHMnV0NUlSTzZuQ0NZaUdCQm9MLUI1alNnRXJBUdIB3wFBVV95cUxOc21jNmFtdU51elEwaG9WY1l6VncyUnc5bGZvTExpVENWYUtqSUJuRVprLW10TURaV3pXZ1FGdW9ESERBVEsxUjViT0ZWN0ZIc3pJRmZuMnIzaFZQWDFncS1BMmxfWHpyWlF1SDFCU0VMZmgtenB6SmpYcUk1NE9sZGRHQmNIRnNpVTdyQjZYSHV2NzY3OE9kT2JMdUY2dkFEZHBRaG9Ha1JqdDhaeS1RMVNhQTUwSWxhVFFjeXNYbDdsMF81c09HVWVtTV93SGh0TkUzdU1jMWN1Q3JCQWJj?oc=5",
-      "domain": "Business Standard",
-      "topic": "Fuel",
-      "seendate": "20261214T064527Z"
-    },
-    {
       "title": "From import dependence to farmer prosperity: India’s oil palm opportunity - BusinessLine",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYktPMTNRM1dCbVhHZjRWMWJzcEc5OV9RMWFOUTd3cWp2cHBUQkxIcWJ2OW9ER0wzSWVxUnhwa0NEMURnQXctZUhlLWxoRndZY3lIT09uajlTbG9KTW5kY256Y3ZQMmhyQXBNUjZwNDdITGJqZm9WTmJIZFpyOEJ5NlF5QkFhUkdMeFVRcjFMVUR1aEZmZUVhU29KQVBZbW1ZWWt1RkxOU2xnOTR2UzhWSnlDbV8wZjVHRmx6bFVHWllTZXFtQXBvR0pJMDlyYzJIU2ttSGUzTTJlOW5lSGRScnVNYmPSAesBQVVfeXFMUEVHYjJmUmJpSWF3Y2hpdEM3RllSNkU5eF9xa3c2bWdGNV8teUQtSzJaNVF1eERBY0puaElWM0R0d3hNYVNtSEF4Y3IySXpTeVVJbHN4Ykd5N293V0NsV2F3UmNKU3BiTkdWaXQyR3pTZDNxRmFjMU9BRUQzUzJOYW1GLWhJcGtSY2F5Y2t6X29YeUx4ejlPS0JLWS14T1luRFdzQmNubU5IQVdIWG5wZXB5Y09WZ2lJOVh3WHFKUnZ2X2R0WWlSaGU4S3lTc2pKeEFWRGp4VEJOTURKLWVWcU5HX2xVekNRbWlZdw?oc=5",
       "domain": "BusinessLine",
       "topic": "Palm oil",
       "seendate": "20261213T053000Z"
-    },
-    {
-      "title": "Why domestic airfares in India keep soaring despite plunging global fuel prices - The Week",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjhZRmgxSjI2RmJBZnhoaXpKVlBnV3hEMUs0WXFEek1VeVBfQks2OU5CNEpCY19lRHVvOEZIMEt3SEJDODF1SU80R3NudTlZcDUzY0VzcjVQOFVTak1yNy14TjJoZ3phWHVlMlRaRjJOejB3WnRBblVRdTZUWHVOaWdDaUVyQm5WdV9yem15dVptVWwzMUwyY2dBTG1QNGhzZUtvck5jTGdhQlhiNWJjMUxZTi1Gbk5FMWFrNkN0T2VBdHM2WmhfNW9oWmNacTktMU4zdW5TaGQ0ZHd50gHiAUFVX3lxTE55OXRTS2wySnVubVN1eU5XNTVuVVQtUk1EbDhmVHRlOHZpYzgyNTUxVEpUNk5DVzNXU0JOTThEYXh0aTF6a09EeGo1Z1BRT0Q4OHRPcjBueC00R2JwMl9uOHhrd0IxUmdmWFZkTUFJT2xaRUVlVUhnanduNVp1SzdnSDV6cWMwT2VTNENucW84QXpzZjN4U1dYUE9nckNra01oYlFwSUF3NU14S0JKTGZQY2Q4UTZPSV9taDZudTF6ME9XQ1NyT1JBRDg3U1JYdWtiNlliX19nWGIyaTFaa3ZOWWc?oc=5",
-      "domain": "The Week",
-      "topic": "Fuel",
-      "seendate": "20261213T025600Z"
     },
     {
       "title": "Hormuz disruption raises costs for India’s edible oil and fertiliser imports - Maritime Gateway",
@@ -178,16 +192,16 @@
       "seendate": "20261130T080000Z"
     },
     {
-      "title": "Have India's fuel price woes peaked? Indian Oil chief says worst may be over - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEUxdWRsdHZ6RzhzbURuWkpucTBiRmZHVWJvYUQtMGNDNk84VkpTc0U5Mlo3b0ZiaTJqQkQwZ3VnMTBuc3NYRXlhRGNPYkxZdFhnazlMcWxqQnZEUmdTb1FMNWs3SmxBUWtfa3NSLXNLYmxxNEFqODhjS05CSklPc2EwMEZ6ZTdseUZocnppOVA4d1BqRzN2dEtqVHlNMXZWVnA1VG1BNWhLOUFTcjJITWZ5bnlPenFIQm8tRXhIVHlqZV9OM2hPWU8yWVd0RnJtWHFVMThaclFSSUxW0gHiAUFVX3lxTE9wdWxzZ2Y1dkF1d3FpZEFwT0p6bnVpNEprUVVBS2NZOUEzMDlOaFhLTGdfV2pCaXJ1VmlMTXIzM2hFcUJtWmh4b0tKTTZFdmhqeG1PN0JjejVXN2tuVDA2cElNY3lBajNqYW9NTnlpVmp2Q1RsdDYzSzVUV2xfeXdaRnRsRE9ndzhOWXRjWjhDRlVUWjdaMm9JeHFwRnB6Y3hLblN6Z0s5OHJHSS1pQTNvWVdMNkpIT21peFpFUl9kRGtOM1JwZlFkU3MtdHBZX3RVTXE4Sy04bEFQcmcxanNPbXc?oc=5",
-      "domain": "Moneycontrol.com",
+      "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress - Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR29xX0NSRXBVcnY4X0h1OVAtYS0tMGhyUlVrNHd2MmJVME4zYU05b3VlUC00UEptZGM5elJCa29paVNXYVJ2NXVPZFd0a2ZNcl9DX3lPZHE4Y3ZiWmtvRHRKYlZjYUFSYWx5bXNSZV9xcFBGNmdvUXBuRV9tbkZDQ3RZbU9ZUGhwdGhtTFduaHRobHVwa2lYV1RVQ1VWT21vOHZ6bGc2TnpidGZZcUkwMkU2N2lKZVJmTXlHV2t0M0JFOTMxQnlvMnplb2VJYXJySW9yNFVjdUxRVlpLSC1tUTVUa1pFS2o1Y2FZ0gH4AUFVX3lxTE83dTRYV0gyMDhKcE1CYzJScVVTa2F4cXNmd21aQUZubS1OcHZkWHhLX3loSldiWGlPLVRfdUJWU3dfMVd6NlpvQTFuN1dGZENaMFhiX2dfdFRxRmJBNXNHbXJob2d5ZmRTdkF2MmdqSTdNMTcwODNkOVFUNklpR25wUk54YUNzT0Y2SXBrakxuNTZUM0Fka0dsN0NmOE52RzBZZFFRV1pBNVRBTmctTjZFTnNid1kyLTlLQWI1YmhUZi13MFlMV3BfQWtjMWdXbnRmc3YyUnhZeDdYMXljSER1X1pFbmlVTG1VNEE2eFZvUHBMY3BSZWdF?oc=5",
+      "domain": "Fortune India",
       "topic": "Fuel",
       "seendate": "20261128T080000Z"
     },
     {
-      "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR29xX0NSRXBVcnY4X0h1OVAtYS0tMGhyUlVrNHd2MmJVME4zYU05b3VlUC00UEptZGM5elJCa29paVNXYVJ2NXVPZFd0a2ZNcl9DX3lPZHE4Y3ZiWmtvRHRKYlZjYUFSYWx5bXNSZV9xcFBGNmdvUXBuRV9tbkZDQ3RZbU9ZUGhwdGhtTFduaHRobHVwa2lYV1RVQ1VWT21vOHZ6bGc2TnpidGZZcUkwMkU2N2lKZVJmTXlHV2t0M0JFOTMxQnlvMnplb2VJYXJySW9yNFVjdUxRVlpLSC1tUTVUa1pFS2o1Y2FZ0gH4AUFVX3lxTE83dTRYV0gyMDhKcE1CYzJScVVTa2F4cXNmd21aQUZubS1OcHZkWHhLX3loSldiWGlPLVRfdUJWU3dfMVd6NlpvQTFuN1dGZENaMFhiX2dfdFRxRmJBNXNHbXJob2d5ZmRTdkF2MmdqSTdNMTcwODNkOVFUNklpR25wUk54YUNzT0Y2SXBrakxuNTZUM0Fka0dsN0NmOE52RzBZZFFRV1pBNVRBTmctTjZFTnNid1kyLTlLQWI1YmhUZi13MFlMV3BfQWtjMWdXbnRmc3YyUnhZeDdYMXljSER1X1pFbmlVTG1VNEE2eFZvUHBMY3BSZWdF?oc=5",
-      "domain": "Fortune India",
+      "title": "Have India's fuel price woes peaked? Indian Oil chief says worst may be over - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEUxdWRsdHZ6RzhzbURuWkpucTBiRmZHVWJvYUQtMGNDNk84VkpTc0U5Mlo3b0ZiaTJqQkQwZ3VnMTBuc3NYRXlhRGNPYkxZdFhnazlMcWxqQnZEUmdTb1FMNWs3SmxBUWtfa3NSLXNLYmxxNEFqODhjS05CSklPc2EwMEZ6ZTdseUZocnppOVA4d1BqRzN2dEtqVHlNMXZWVnA1VG1BNWhLOUFTcjJITWZ5bnlPenFIQm8tRXhIVHlqZV9OM2hPWU8yWVd0RnJtWHFVMThaclFSSUxW0gHiAUFVX3lxTE9wdWxzZ2Y1dkF1d3FpZEFwT0p6bnVpNEprUVVBS2NZOUEzMDlOaFhLTGdfV2pCaXJ1VmlMTXIzM2hFcUJtWmh4b0tKTTZFdmhqeG1PN0JjejVXN2tuVDA2cElNY3lBajNqYW9NTnlpVmp2Q1RsdDYzSzVUV2xfeXdaRnRsRE9ndzhOWXRjWjhDRlVUWjdaMm9JeHFwRnB6Y3hLblN6Z0s5OHJHSS1pQTNvWVdMNkpIT21peFpFUl9kRGtOM1JwZlFkU3MtdHBZX3RVTXE4Sy04bEFQcmcxanNPbXc?oc=5",
+      "domain": "Moneycontrol.com",
       "topic": "Fuel",
       "seendate": "20261128T080000Z"
     },
@@ -204,20 +218,6 @@
       "domain": "Sarkaritel.com",
       "topic": "Fuel",
       "seendate": "20261123T080000Z"
-    },
-    {
-      "title": "Cooking Oil Could Get Cheaper This Festive Season As India Cuts Import Duty On Edible Oils - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazV4Vkk1TWd4cWU2Skc5c2xDVjdWc1lsWWdpZHBWamhGeW9oN0Z6MmxKUDJIck02emVoM2k0VmwtSHdINW1BR0JSZDBDY0FuSnhkbkhXVDVnTFN1ZllXeFNfdEw1c2RPdk13QmRDZWtJRXBmRzdXTjNDSFR3cUNzSDlxaTIyXzlOQlhzOGVIaTVrYlF2SU5mN1ctamlFWXJnRE9KVm8yWUVmVkkwX0VLNFlUSms3T0NaeEJkVWxMaVBBcFnSAcsBQVVfeXFMT2w3UW1EdktHLXJZcWtSYy1PV00tYWQyTnNMWWRRTFhpSldBaGhxb3JrRzVsRWw0dDlsSkxLRkt1WDdLLWtQd2U0WlgzQzVSZmhMTE5Dc29xTWtZNk5CSUZYVkhPMzBxNk9DM3VYdlgwbHhSeFVjV0djcnhsQU8wLVZIS2FIOWFaODhqWGx5S3lkd3ZHb3RvcmJKc20tVFpLbmtMOFYxbVlaNFNJVEhrd1hLMFd0YnI0VFozX3JFQTlWZ3BPVkpndlFwYlU?oc=5",
-      "domain": "NDTV",
-      "topic": "Edible oil",
-      "seendate": "20260924T070000Z"
-    },
-    {
-      "title": "India cuts edible oil import duty to lower prices ahead of festivals - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUVVRjViazBlTGt2c1RDV2M2UVhGajQ3S2w4eTJBNHNtNllBWUNMYUtVdlEwZS1EbDJQMmxxYkV4TklIanpCZldKcXhrU042U1NqblFvcW11U0xUVzJPdDExV0xadThIVzM5VHMtMEcydTlvSy1OdHEyQWF6aUR5MzB1Vng4Yk1VTGxIRTI3clppMVF2d2hqaDhNZTBlSXJ2OWc?oc=5",
-      "domain": "Reuters",
-      "topic": "Edible oil",
-      "seendate": "20260923T070000Z"
     }
   ],
   "alerts": []
