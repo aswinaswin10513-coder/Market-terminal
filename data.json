@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T21:29:01.831284+00:00",
+  "updated": "2026-12-17T07:58:39.752743+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 182.4576,
-      "change_pct": -0.12,
+      "nav": 180.8088,
+      "change_pct": -0.9,
       "alert": false
     },
     {
       "name": "Nippon India Gold Savings Fund Direct Growth",
-      "nav": 49.8156,
-      "change_pct": 0.2,
+      "nav": 49.3243,
+      "change_pct": -0.99,
       "alert": false
     },
     {
@@ -31,11 +31,46 @@
   "commodities": [],
   "news": [
     {
-      "title": "Eco Fuel Systems India Ltd IPO - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOGxKaTNXS2dXTE84Q2VDLWYxaXB5VXFrQl9xNU1KWF9LeFdOalZpMWU5WnlCa1dadlRWc2dmQzRFdnVsSm1PeDJEbm9aZTVNRXpVSEE1d09uNlIya2R1VUp6RlNYTmtkbEdFazhiNVhKSzItc1RYVzlxaTYyM3Y2SjhSU0M1aWFFZ0tDdTdRd0RrQ0F4RjViT2UzMmpHcG5YQUVBb0ZKVjdOWnBiOHBN?oc=5",
-      "domain": "Moneycontrol.com",
+      "title": "India: Vegetable oil imports fall 14% m-o-m in November; palm oil gains share - BigMint",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjNRQ1ZFTDBRWXQ4c1ZfWXRzM1VBdEcyVGNJUWtXMEdIdGdsd0xOcE5oVW93djR2dS00YXZzOHZ4QUluZmVXTEduQi1SYnByemtaTVFqRG12M2J1RGpZU1hPZUVQQVpLQVpDMHhESjlrbmtydXlVU3FXRVRnaXBIUGhyS2dZU2p2MjlUY2JHb3o5eTF6bGs4RFJWbXgyRUJoVzRTanZXWDdKY0FhQ3pIMlVCUzczTWNfZ2g5cA?oc=5",
+      "domain": "BigMint",
+      "topic": "Palm oil",
+      "seendate": "20261217T060609Z"
+    },
+    {
+      "title": "Petrol, Diesel Prices Remain Stable in Major Cities on Dec 17 - INDToday",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWHIxV3J5ZWR1Nlh0Rm5Ocm1hNTdqclhSZkQyQmtJSjlIWVVBbGVpWU42d20wTGNVQzR3b1d1VVd0ME50NktfWUhRNDVMLXMxQWc2cFUycmhlQnJ2dGJZMDJwWWdFa1liQllUQ2kzV2VDSk9nYkRGWmdvcE9KaTBwRHJDYmFIOVp1a2c?oc=5",
+      "domain": "INDToday",
       "topic": "Fuel",
-      "seendate": "20261216T191504Z"
+      "seendate": "20261217T060251Z"
+    },
+    {
+      "title": "Palm Oil Prices Ease in India, 17 Dec 2026: High Stocks - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2prY2Z1OUpUcXVHRDB6UlZfVDItZnRQc2tYVlpPT3UyU0FNY0RZcFBrcFlHRkJoYmxYODU3TmNTTG0wbXZmdUpQNEN5UllOTTBJaW84cmdQVmZOelNPNGpOY1VDTDhnczlDZmlyOE5rTXpzUDg4aFMzSGltcjBtMmRQSFg4UDlCNXRtb1BESU1rR254Wm5N?oc=5",
+      "domain": "CMB News",
+      "topic": "Palm oil",
+      "seendate": "20261217T054023Z"
+    },
+    {
+      "title": "Palm Oil Prices Steady in India, 17 Dec 2026 - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDZHeWIwZy1DQ0xqa1JXRWJUQXVwaEoxam1pV29nZVV3d2F4aTFvR2JPVVFBa1dOZGtoZG1WUlEyQjZaUUdzSEVLUG56V2U3VmZoc0I1U3h3Um1nVkQzeUxNa3pDQ2lqOHRjRnlULUljS29iMng4c3RkbzhBbEVwc0xnRnY1QXlUemRkNkNQWXR6ZEF2VFlJVG5ySHIzdTdL?oc=5",
+      "domain": "CMB News",
+      "topic": "Palm oil",
+      "seendate": "20261217T052505Z"
+    },
+    {
+      "title": "Mustard Prices Rise in India, 17 Dec 2026: Tight Near-Term Supply - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTEFIV0pEM3V2RExOdVpoRFIwZG1qeFlpUG5nS3pUN1BZRGhjTVFmMjV6dmdWWGthaUdQbWRhYklZU3F2R3F2VGE2bHhodWZDM0pDejJfNjVEV29LRGxLNmtqMGRMcEFTMDZvR0NNandFcUpkbUFNN2NsWDhHdVM4bkRqeVlBY2Rlck9VWXJn?oc=5",
+      "domain": "CMB News",
+      "topic": "Edible oil",
+      "seendate": "20261217T052219Z"
+    },
+    {
+      "title": "Petrol, diesel prices today, December 17: Check rates in Delhi, Mumbai, Noida and other cities - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUWU0b2I4Qy0zWUdXb3ZKMDh3aEdETjFSemR0ZjJrc1VfVjJTWVIzYUdDNGtYaFNEMWpNQVJhSG1lM0RlLWZfU3prYk5adVhlMzlzbjluT25qUmRlMWVkTzRZWGFFTDVaLVZoc3lmdF9yc3JCcVpvOG5RMkVreGt3YzBCMmxCdi1qSGJBVVgzcEVqb3B6ZmhGUGRiejFvdm9mS1A2TEFSeWplS3dHSXoyQ0dRXzZ4dlBPdTA0SmptY3ZFaUJHRG1XRTY3S1gwV1ZrNUR0VlN6bHNjWkJnRFE?oc=5",
+      "domain": "Livemint",
+      "topic": "Fuel",
+      "seendate": "20261217T013307Z"
     },
     {
       "title": "Food inflation stays stubborn as rice, pulses and edible oils drive India's retail price pressures - AgroSpectrum India",
@@ -45,20 +80,6 @@
       "seendate": "20261216T191025Z"
     },
     {
-      "title": "India cuts crude palm oil, soybean oil tariff values; raises Palmolein rates - BigMint",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzYwQnN3bkFtbDE5a2FEUWZTblQ4MjNySVhSNUVhaWNTd0VjZGM3ZlBjNDUydExmZzZfcG16elVZV0lZNU5FbzlRbDNmZ0VPd3ppWk9JM1Fob2JjdndNeEw5UzBveVJiMTdJS1VScC1NNzZBV1dROURRN1BFSHVPQ0Q4V2tWTkpUaTBaNXFLQ1RlS3g4MURhM3FJbGE5M1FmWGdMWDI3RVZENFY1MGZlbzB5UkczVTNkNWRjSQ?oc=5",
-      "domain": "BigMint",
-      "topic": "Palm oil",
-      "seendate": "20261216T130954Z"
-    },
-    {
-      "title": "India's edible oil import bill surges 24% to $19 billion as import volumes hit a record 16.92 million tonn - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSm1oV2lBX3NlYkdvWWtnS1huNzBRMk1Fc1ZpNWgzMDNmOW13VlF4LWdSSnMwZE5tYWkzMFFTYkN1NjNuTndNb2pyVkp4c0dCdU5YbTJvQUJTRExVaXMtNXpTVkg2XzZhTHFxRnBFMFlETzQ5NHc4RmFoLVJ1VG5YNFJxTGVFR3RMSFJmVlphVldBTldqNXhJaVpoZ2dhR1ZQWU0yeDNxcG9wbTNpb05UU3Nqcjg0aTE3VWZKd1p4bGlpVkR4QlhRVnNXSWZqeEZQRWhVU0lQVkxlRTI5Z0NRMzJsTmhtQ0NLRFdJMUo3cm1faFRFZ0FVSzNCMHZCUHFBNVRacmdZOXUzSXFBYk9hVtIBlgJBVV95cUxPdVMza0xlMFIxOWpEcmtXb0dVZmlLLXZpZTFJVVdwdFJOQ2N6WnJWdl93c3ZZUVU1NDktWGp6NGRWakFMUWJtYXQ4Qzh2RjJMc1RFQjhsZUFJdXV1dUNmS2JGMGJZNTNDaXlJaVlxRnNtWjRvME5MLU5ZR2VudGFIZXpOYjFKa3JZcTJOcHlHbjg3YnlOUVR1LVhoNXBtOFZ0NlprekM5Tm90Nlk0Y1gtYkVsbDJINFVTQWpQc1g4OHRPOXpkNXhremIwaTBGMEVTV1lRWUxIVFIzN1poNHM5ZEdSb3JGeTNlSmtHR215MU0tb1Nianl2YUhncG9HM3JPUGVOQ0IyT3FTbGFONXpBVlJzZFlrdw?oc=5",
-      "domain": "The Economic Times",
-      "topic": "Edible oil",
-      "seendate": "20261216T124815Z"
-    },
-    {
       "title": "India's November crude oil imports fall to lowest since August - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
       "domain": "Reuters",
@@ -66,39 +87,11 @@
       "seendate": "20261216T083339Z"
     },
     {
-      "title": "Crude oil hits 4-month low: What it means for petrol prices and inflation in India - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdLMG1scnhNYXEtSFhKM0c3SzFkdi1TaUQ3OFBqUzlRQklxTzhud1c3SF9pUlR2Rl80VVZUb29qYll4U0tPVl80QVYyWU1PLTU1NWxDbi10UE1UNzdLMEx5cWptQXEzMzFPcTRBTDJGRWs4emR1MVgxTHRWMnBXVkY3QjZLSGJzOE9tTjlMU3RsUnptSEk0cnJsTTdqLWhqWmNwUnRPUlBSRzRiLTdYUExtckw3Mi1UcjN2dE5wUl9mWVpoTHYzWXE2Mko4Z3fSAdYBQVVfeXFMTUQ5SDBiLVZSVGNndWlzTEx2WWxDdlJHU2I5cmRYUzRPT01pZzhjc3FpbFBEMnNCTHdNYlpaUzBJRXpjMkM1dlBqeEF2T2tGLUZXNGQ5NFpTOTBfRWJGbTFVN2syc3gzMDFQYVk1TTAxdDJlYVRPTERmeC1HamY5SmlwUUNTWTdTNTBiSkM3ZHo0dmpBUHVfMmRNMFIwOUdHc2k0RC1iMTk2ZXJrT1o4X0N4eWxEZkpnQkhGX0UxUWprNnRNZmQ5cENyRDhJaTY4dFFlckZuZw?oc=5",
-      "domain": "The Financial Express",
-      "topic": "Fuel",
-      "seendate": "20261216T070629Z"
-    },
-    {
-      "title": "Palm Oil Prices Steady in India, 16 Dec 2026 - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWYya0ZpTnVweUJxMGtXRHJpRXZjMW5XSzY1U3J2cWxHTGZkZl95cnhnVmRJUEF4dEJuVlVPbm5DYkpxXzd3QzVnYnk2LWNmQjVIWlc2Wi04MUVPLTJxRm1WX3FoWWkwNVp0UTZfckk4SlZkTlNkVTY2MENKRm1FczhFMWJiWEZMLWRHX01TTHBldVJrMFNRTjFuNA?oc=5",
-      "domain": "CMB News",
-      "topic": "Palm oil",
-      "seendate": "20261216T062919Z"
-    },
-    {
       "title": "India faces edible oil oversupply and vessel unloading delays at ports - УкрАгроКонсалт",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTVxcHNnMFM4RzQ4d0xGUmthMmV1V0lmZVlhVzdoQ1lVQi1Ed3hwNlhTa2UxOFA4UVV1cFZsRkRBcEhDVHBXQXRPenVlM0I0RWdmNVBGbXNBTWFuVE1ybXZ1bDdiN2FQLWowbmRKU2NkTk9LbHc0WXp3SUxxbmhTT1E5U3VabUJLQXQ3YzFSMHJOSURINm5LdWxRcWJObi13YXRJcllqUFNLQQ?oc=5",
       "domain": "УкрАгроКонсалт",
       "topic": "Edible oil",
       "seendate": "20261216T062522Z"
-    },
-    {
-      "title": "Palm Oil Prices Ease in India, 16 Dec 2026: Crude Imports Rise - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BsZDFEcndVU1haTlRVM0lfeGZ5MVFtekpOeEp6Ym5nZ2MzQ3BsRGdaRjhCZ0wtQm8yZDJwby00a1A1bGpQQkktUDhfcUZRWXNCcXJnd2lIYTRKMTZlRDVSLVNUX2Q5cjNrTTYybkNkdFQzZ2E0Rnc0ZnBKXzN1dkhMS24wd3JnS3RGTnlMSDlmdDZQZFlz?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261216T054220Z"
-    },
-    {
-      "title": "Fuel prices today: Check how much petrol, diesel cost across major cities on December 16 | Full list - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGNRN0dCRjNPSEE3VTNTNFNRS0llZy1BY3lOOFdQQWFEek56VkxuTHJDSmVKUUpKWGk1ell4S2t5N0R0MGgyaktrampwWEl0anNiVkpFSkwzOWVCYUMyb3F2LUQzYXlOQnZLMFExVFVkQlpzaUdIemlZU1JUYmxkRjRhNC16NUduRUIxSzNmSXpyM2VEUTBKM09ud2VkSGVvRzBFUDU3LW5WSUNzemYtVDlxTnNsb2ZIQ1NmVEVDclJMQW9GY196VDJScGdhaF9LLWwyWDJfRzd6YlQwTDdkNlpDNklIZXfSAewBQVVfeXFMTWk5Tjk1MjA4U09Fc1BtYmx5Tk1lcU5sb252UnowZzVtWXU0VUNMbU56bGtFOU5hQlVIQnpLUjd5eHpfZGdRMlh0Q2xMVmRqTnpYb09Pc05CNjJOYVk0NlBKajVicmdNdzdjZzQ2WFpQYkV5REhXLXRtWkVENnpISlM2NTBDUTNjTVZKODhzNUJob0dqcE1wSms3U0g3WkZRLWlvSkhlV2ZmVjlaTU5ubWNiaV8yeTJOaWxIZ1ZEMXBUc29GY3hSMHdZVzYyQ2plLUE3elpuMTh1MVgtZlNJYkVmZG9zbTZrZW1HWGE?oc=5",
-      "domain": "Livemint",
-      "topic": "Fuel",
-      "seendate": "20261216T011617Z"
     },
     {
       "title": "India’s Edible Oil Imports Jump 23% To 14.82 Lakh Tonnes, Crude Palm Oil Fuels November Surge - Free Press Journal",
@@ -143,13 +136,6 @@
       "seendate": "20261215T080145Z"
     },
     {
-      "title": "India's palm oil imports hit 15-month high in November as refiners shift from soft oils - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaDMtX3hlc1BBVjY1LW5nS1FqQ0QwWDVKLXhHX0dRQ0s2cVgtcHYyTVZFSi1LLVBGQWU5ZkhnLUY3RnZpU09kMjZxekF2aS03cFVVV0pJVTNuRVNPLS1uSFJjSEtteVEyRG5WdGZPR3ZnRXdQbFFOaldfN1dLa0hpTGlXUGl4N3RXX182R2dyQWxPV2RhcTlDR2lfbWh0R0x5UzJROUp6d3VnVXJCVXNBSE93c1ozTHl1Qlh4ZmI3am9zYllpcWgxdFRiVTZzQWJzTXh0UG16WG9yMVNRbzI0WXlzcThkbFJxRHIwNVhNMWdfYUpfeFlnRG9JOULSAYICQVVfeXFMTWhiZVotNTZFdkstNEhuZDJxeEh6RU5tcFVJWkVhUzhYUmhGeFp0cEFBaFdSSU82czItMll4ejZiOWdEODZOekluZDRnbmk3TkQ3cEhIUlUxNVVDczhmR2FwOE1kM0x0YnJuUW9Bbk9MQWZ0ZzFZSDZfcW1wbWRaa2I3SS1oSU52TG5ycmVqc2RnTU5mdVN1X1pKWlJxcEs3NDFGUEFtT2gxbHhNZllaV3VKU1E2ZmtDVEtjb25wUlZyTUk2cHh2VWFKUlBWdmtmd0tQcS1nQm51c003Mi1wcTQ1QmNGUVQydmE5bEpOTmlmTDV6WGYyX2s3THRVUVpkUVdR?oc=5",
-      "domain": "The Economic Times",
-      "topic": "Palm oil",
-      "seendate": "20261215T075432Z"
-    },
-    {
       "title": "India's palm oil imports in November rose over 10% month-on-month, trade body says - BusinessLine",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOFNGaU1PU3BUal9SNlRjYmZqRHZlVzZpbGtUSl9ZSmNmd1BDTnRRbkI0WFB5TUVzUFdfX19fY3dpbVFGZHdxMHlMelJsblYybTlVRWdZbncxV2FMRkRkSFpROFpkcGFidm9sdk1uVExRS0E3WTk0WXV3bjNSMm9EbXV6ekdmZEtpYV8zdU5tQ3VsNkdtZVl6dmJNM2lwRWJlek5qQkJ1WnVPZFBveV8tS3hkX0xHWExna0JCLVlUZDRTdkFzeFM4M1llVXh2RjZQd3ZudlU0dDlFY2FZME1sdnhheGI5N25FMmZQcdIB8wFBVV95cUxQSjV4NGR5SDB1aG13UmgwMW9ZeWFRcnItMlAxWW1lc0w3RU1iWW44Y1d0bzljUFlmSERZdUY4cjBoYTBsYTVUUy1SQXprODlpSWJ1Ym5PUHJVdGVOeEM5eFNRQlZvbnlWVHB5bUlBd1FiMFNRWEhSODVTQktUU2dJM1F0eHE5NTEtQ2ZMVUtaRURDS29WNUVIN1dxdmwwX3EwcUlYOE92eVdndURKRkJTekhNVkZuNlQxRTdmLXNsN2JBZGNDOFJ4Q1lMc0tnTkt6ckJiN3hRVkdmNFJqUnRvdXY0NWE3QTFaNWZlWWFMNkF4YjA?oc=5",
       "domain": "BusinessLine",
@@ -164,11 +150,25 @@
       "seendate": "20261215T064009Z"
     },
     {
+      "title": "WPI inflation eases to 11.92% in November as food, fuel price pressures moderate - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXBQS2FGa0tWMnd6Sy1BTy1qM3dTV3pWSFpfWGhkNFNsbmUxeTluZVA4TzhreGZqOGNGWFZFZGE0RVFpdVdVNEZXS0xkR01uWDRFSEhtWVhkWW44SXdnOW4xZmlIN0lpSk9iQlpTTHBkWHE2MC1KVktBOTNPQVktR2lyRVRsTTVUS1VrTzE5dUJTMlBCSFNZWFhCQzVuQUs3cXJKbzFHWHc0eGZQV1pINmxtMmx1Nzk1Z21WTjc4VkRnUmdXSFd5UW1jONIB2AFBVV95cUxQQTB0X2wzRGVvNFRGNmtuWHg0ZE1HQW5Sb2x5cUVOR2ZHMU1MWktnNlRfVmhMQUxmbUJTN2xaVlVSdE4zYmg1NFBPZzE3WjZMVjNOa1N0cGFrM2VXMUZGTkVYNnJGSFNBV2ZrVk8xUHVaY0VUV0YwNWhSeWVKWXdreTBGRnVPNVVPMmJpM01hSll2Yk9KbVhHWHNpOEN1TExaYzhfZG5iZXJjNVZ1TTk5T2ZVUWFORUJJSlZaemhCeTJoY2ZjVXZueEszUVlrY2hKdEk3ejRTYkc?oc=5",
+      "domain": "The New Indian Express",
+      "topic": "Fuel",
+      "seendate": "20261214T070857Z"
+    },
+    {
       "title": "Wholesale inflation eases to 11.92% in Nov as food, fuel prices moderate - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGNKbk9SQjV4a3dCRTllTjBudF9FbnRhV3JHd2lOQWdxZEtOVGhYdWtNMEU3Sk5xckpxc0Y2OGFfa3JYd0xqcWFBYS1LenVwQXRrQXBkY0pDcUs1ajl3Rk1WRzVxd1dScWRaSUtfTzNrNWtUUjFoaVV2UnA5X2tHZUpHMmZrNnVtOUxDWHhlU2Y4V3JzWm1lUlQyYnpJemVWUUgyVUpsa3JmT1J6VVdaSjgyZW5HSHg0RG9OdjlHMnV0NUlSTzZuQ0NZaUdCQm9MLUI1alNnRXJBUdIB3wFBVV95cUxOc21jNmFtdU51elEwaG9WY1l6VncyUnc5bGZvTExpVENWYUtqSUJuRVprLW10TURaV3pXZ1FGdW9ESERBVEsxUjViT0ZWN0ZIc3pJRmZuMnIzaFZQWDFncS1BMmxfWHpyWlF1SDFCU0VMZmgtenB6SmpYcUk1NE9sZGRHQmNIRnNpVTdyQjZYSHV2NzY3OE9kT2JMdUY2dkFEZHBRaG9Ha1JqdDhaeS1RMVNhQTUwSWxhVFFjeXNYbDdsMF81c09HVWVtTV93SGh0TkUzdU1jMWN1Q3JCQWJj?oc=5",
       "domain": "Business Standard",
       "topic": "Fuel",
       "seendate": "20261214T064527Z"
+    },
+    {
+      "title": "Costlier Food Set to Keep India's Retail Inflation Above 6% in November - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFB6YnlxeEswQXNER1ZJSVUyWTlLOG9aVDFfNEh2NWdtWmZzbmdiWHdkb0s4R2xNeFVtVXF6Q0RsbVJMMjhwU2ZPektONE1EZmxYcVBKN2doZUJ5NUpzSHVqZWxXc1hSRTBhRFpJWFltd1lzT0FOWEphbWhoTWNtM0VXaWJpM1JxWTl4N1d6S3pSZHVKX0RabFhLYnJ2Yk5EWjhlLWo5MW5QdVU?oc=5",
+      "domain": "Industry Odisha",
+      "topic": "Edible oil",
+      "seendate": "20261213T141638Z"
     },
     {
       "title": "Hormuz disruption raises costs for India’s edible oil and fertiliser imports - Maritime Gateway",
@@ -190,13 +190,6 @@
       "domain": "Jagran Josh",
       "topic": "Fuel",
       "seendate": "20261201T080000Z"
-    },
-    {
-      "title": "Edible oil prices add to household burden: Delhi Congress chief - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckFBQkZDTERQZFNPREE1cUZxSEZ1YldGbnNGMlJMMUpSMjdFcHFZd2hndVo3UzEzWGJ3UmhzTGkzbG1ySFotSzRyUC1LVG0zR3JnY2RENWViSWRpSXE0UHVDU2VYMlQ0TzVPaU1QX3VmWF9mRnZlX3A4RTBGa0g4RlBpMWl0ZURkTER6ZXpTN1ZGQzlKMUxUR0ppLUNIbG1VZkdYNDRR0gGqAUFVX3lxTE5RTnFfb1BrRUE3cEJOVmVSdzNaT2NQSG53a1A2WjBPZnV1WENNSDA3bnIxaGtGN1pMbFNXcnM1RVFxRXBkempHNG5MNVRrZEhFclZ3WGdPdXZkN3padUk0dU1qZHl6YkRUMHRYV3RNXzBzaG5SYV9DWnNzcURDWDJqMEJmU2pxYk56dXRLeWwwRllRbEFyYW52OFV2WnlETjdWaWsxdHJ6TGN3?oc=5",
-      "domain": "The Tribune",
-      "topic": "Edible oil",
-      "seendate": "20261130T080000Z"
     },
     {
       "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress - Fortune India",
