@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-18T17:57:19.999999+00:00",
+  "updated": "2026-12-19T07:19:46.204673+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 180.7624,
-      "change_pct": -0.03,
+      "nav": 181.2431,
+      "change_pct": 0.27,
       "alert": false
     },
     {
       "name": "Nippon India Gold Savings Fund Direct Growth",
-      "nav": 49.6517,
-      "change_pct": 0.66,
+      "nav": 49.3384,
+      "change_pct": -0.63,
       "alert": false
     },
     {
@@ -31,6 +31,13 @@
   "commodities": [],
   "news": [
     {
+      "title": "Palm oil’s rally hits wall as oil crashes below $70 and markets reprice the biodiesel story - AgroSpectrum India",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObEl1NXo2TG12b2Y2U3pNR01yT3ExSE5yYm4tZlRfb2hiaFhPVjhuLVp3bGZPZVVlaUtnM1A3ZjZPVnZPNElJRUtOeEJ3TkUydGtXLUhSVnVzZUJlY29vWEdaUkpNdGhfYm9JdGtGbEt2N3RpNkNlNm9vNnRtU2xPS3MtejNWaHlKTk1KUno3eWVyZWZmc211cFdLQXhDcmxZMWY3WmJiWlZQVkdsSHBDcnIxV1F4clQ4WHh3YjlmVFY4VTVlcU1idFg2MU5rYzMyREViTlln?oc=5",
+      "domain": "AgroSpectrum India",
+      "topic": "Palm oil",
+      "seendate": "20261219T043229Z"
+    },
+    {
       "title": "Domestic edible oil sees decline in price except mustard variant - AgroSpectrum India",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmpHSDhJSGlEUFpVUmlkMms2eUhlQXpnZ0pobjV1VlEzVmZFamNDbGhzQ3JJQ1JIbmRKdnpHMjNCaWNTdFVDcjJuVWFjbjd3UVJrX1JGc2NkU2hBVV9OZlBBQ0xiZFg4WmNxNXBLN2xiTnVmOTlKWEk1WnJRQjdaV0t1dkplZFpId29jc3dMWVJZSnc4RkoxdFlIS2o5akEwM05nMzhyOW5leEdFUkZCVzREczdSc0NaM09vdHZ4OFU?oc=5",
       "domain": "AgroSpectrum India",
@@ -45,25 +52,18 @@
       "seendate": "20261218T093113Z"
     },
     {
-      "title": "Air India makes aviation history with first international flight using India's own green fuel - Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTFBS2h5RU9fcFZPVU1yX2x6a0NPRDRHd05KYU5jZWFFaEJDOG5JVWVtMFp2T0hpdDNWa1Q5aU55SFp1Ykx4dmNtaktIUlhWenY5em5QR3BBcXNiNVJVR3REVU1vSFo4YXl3Z1A3cExmOVpxUE1hdXlYcnJ5a1ozb29xU0NrRm9NWTlDX0tNbWd0WjlhWGJ6SG0xUTR0LXR2a3BwdUdfUGt3WGtjUDNqRzgzYk05elY1NlR3UzdCTXhUYUQyOEVUYnhaZmN3aTdQbjdYUXVJR1hGVEnSAe4BQVVfeXFMTWd0R25kak1jOFAxajFVc012MHQ1V1lvbVAxaUpoWktoTVRmZlRrMUR2MGtQVVZzVHg0eHBLaEwtZGZpUDJlLTdMbHE1cWswZG5CN1ZxbHZ1ZjZLQVh4NGZSZW1nLWVUdFcxcWs5WElnWUJLNFNOUUhqWlBlQnozNlZNZ2plcXlRMi1mTnQtUG85SGtNVzZITnRtbmNfUWNZWmxWZFNfSzQ3dFBRQ3JSbUtqX1U3bmdwdnZMUHA0ck9DdFUyZENFWkYyMk9ZOXZZbTk4UlpZdmlTeDFneWY5VVpJNmJKS1M0MFVjMlFzZw?oc=5",
-      "domain": "Gulf News",
-      "topic": "Fuel",
-      "seendate": "20261218T090205Z"
-    },
-    {
-      "title": "Coconut Prices Fall in India, 18 Dec 2026 - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1YzanNWUG5Ud1phaTlCUk1MVHd4Ul90ODFOeVphV0hENmxQRjZyU3NkT1dNVnNoVEdlU1FUbVlJTmJpeWZrX1ZTUFZ0Vnl4WU5VYXUtY0ZWN1NPX0dBaDd1WC1lcG9CSWNLM1pxREpRR0tXZ0s5am5Qc0NTcXMzTTZFMW5YT0xCWWdzdzIxVTUtUEg5cTVvR05Qbw?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261218T061438Z"
-    },
-    {
       "title": "Petrol-Diesel Rates: How Much Are You Paying Per Litre Today? - Dynamite News",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3JlNGZFSzY0TVRNc0t4ajJiMjBzQmpBRWkwU3cwV19pbHNOSnpwNElZYk94cmJYMGdhVC1nT2d0VHJFejJfU21lLVl3SWxBNmRxSzNVZWhzVF9ENjZEcWk0ZDJxQllIV0tpQXlIb3BpQVBnNC1wSzZxSy1JcTVITnVzd2kyZ9IBiwFBVV95cUxPVk8xUkNLay04X3hYdTRaczZCZ1NUUlRBaUxYNVVoRmN6Y0prTUk2TnZKY2lab1FCYkhYSTZhcEFfSmtEY0huNDZ1WmFjUER5X1VhWVBJNkZhYy1sR0hwUjc0bWhIdGZXMGxEejBUczU0a0tSQ3NTU0dlNEZ6VkVLM3Z6aWFHeldSb1hN?oc=5",
       "domain": "Dynamite News",
       "topic": "Fuel",
       "seendate": "20261218T051356Z"
+    },
+    {
+      "title": "Price surge fears spark buying rush of edible oil - Mumbai Mirror",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQck1keWtGRDdjdUhCM3paWndheEJOQklBa21LbUhsemtxdFhPOXM5c0xzbzkzdjBBRXFqS2pjTkJLU25tWnNTVXRlTDBBSE1BcEdsNmdhNlEwN0EweWloaWxWVDJONzRDR2FwMWlFX1N4dkxiakFkblFzd1dqdDlKNWRkVnlSeW9LbGwyaUNRRk11NGpneHdV?oc=5",
+      "domain": "Mumbai Mirror",
+      "topic": "Edible oil",
+      "seendate": "20261217T222355Z"
     },
     {
       "title": "Indian Traders Cut Palm Oil Purchase On Rising Premiums - NDTV Profit",
@@ -157,13 +157,6 @@
       "seendate": "20261215T101824Z"
     },
     {
-      "title": "India’s palm oil imports hit a 15-month high - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdGs0MWV6M05nNzdUYm9YWEFSejVDa2dMSzFESDZKNWkwMnI4UndWNURwanFWQTBUbkk2dkUxZHVQRmJWUlJqMm5ZaWlzNnpaYTR3RUFqVkNrQ25rU3FaR2lTSk5HU3M5c2k5TTF0dm1nV3l0VXI0NTc4c1FFOXJTbXp4ME9IUQ?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Palm oil",
-      "seendate": "20261215T095814Z"
-    },
-    {
       "title": "Crude Palm Oil Imports Rise 53 Percent in November as India’s Vegetable Oil Imports Decline 14 Percent - RuralVoice",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU213RjZHSTcyTVNKTHNuNlZuTWVjMDJFV0dEUDB3ZlZUT21iaWltN0tUTmVZTWNQdk5FeUNYbUU2TEdmYXA2RlpCYkJTeXpaejN2SDBBbXp3WFdaTzlKQ1ZRRzNBenZ2WVdVMk5senM5WXZFNXZJNVRIQ3N4a3MzZUd2Ql81Uk5pY1JXUXB4U1pvTHp5aXg2SE5STlh1MkpueFR1M2JMcjB4ZnBoMXdWd0xVWlZ1UFZEUU1zNlJqTk1ybnBnZVdzU1R5Tm16ejRpVmlxMm1GWdIB3AFBVV95cUxNcFh1QlNYc19lUTFzWDhNQ0syaUhnY2xrM1BOeWJPeGlzckFMSnRNa1hPS0F0cHNrUml0blc3RFdmbzVKZ2ZhMW5ydldndGFPNVk5dzBmYWd4cE1iMTlOcHYySVZSeGxyNFVfX05jTVdsMmk4Y3FPeUktS1JWQm14RFBYYmszZjhJd3FqVlRZQTM2SXhpa1lrSk1ST3dfbVZQQlNrU2RfbFdpbEtpQVhmc0JNUmNKUEpiZk16T3RrOUhFQTJCdFFQcHZzbXMyblpXUVZjQU5UVHRZeVlz?oc=5",
       "domain": "RuralVoice",
@@ -211,6 +204,13 @@
       "domain": "Fortune India",
       "topic": "Fuel",
       "seendate": "20261128T080000Z"
+    },
+    {
+      "title": "India may have passed worst phase of fuel price crisis, provided geopolitical situation does not worsen: Indian Oil Chairman - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcHl1ZTIxWWxoSHB5UlpreTVXX2RrZVlOYzFUa3NkSTJjNElyU05ONHFaQmd0R1M5ejE0OWpxdm4tZkVFNE9JdnVkSlhFUGhheHk3WjFBUXJIV0JfUWt6bnJ6WHVEelFKSjhXaThqdFhwZFVaMXNVczRfVks1Z0xoODB3ZmV0ZEd5M2ZSZm85dHVaOFdia0IxSDB5cTlRLVliWFNlcWNwSlZVQXFsM0pLNHc0aVFDemtRMklTc3FabHRtLW1YMmE3WlEyWkd1OFZYdXBzNjJYVGtQQVRVVGdya0d4X19VNERlZ1lzZ0ljMjlqV1lVc0g2Z0dzT09fX0tzS2FKMA?oc=5",
+      "domain": "ANI News",
+      "topic": "Fuel",
+      "seendate": "20261127T080000Z"
     },
     {
       "title": "Petrol, diesel prices rose just 7% in India in four years versus 50-70% globally, says Hardeep Puri; but - The Times of India",
