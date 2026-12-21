@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:34:47.946071+00:00",
+  "updated": "2026-12-21T08:17:56.745974+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
@@ -30,6 +30,41 @@
   ],
   "commodities": [],
   "news": [
+    {
+      "title": "Petrol, Diesel Prices Today, December 21, 2026: Check Latest Rates In Delhi, Mumbai, Kolkata, Chennai, Bengaluru - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0RlNTI1VGZtdGp3azlDS3ZuaFhVM29hUkZJRXZPSHYzNEtvYzl3U0xja1BJbGxLNnlSdExDRUlSbjdWS0s4ZmFSeEw4eWVCSThXWjJHQUhCVm81dkJCWlNpWHpXODk2R19WalByai1SazBZd25IZEtIcjMzelRnVXNBRWYtY1JxS0pObmZuMk5DUV9CWFlWUEVNRlpmYktSMEFSaTJHSmZDODBaQXgtakdDZTVFcHNpUXNneHREbEtCTjlNS05sVEV0UlZacXpCYUlHa1RUdHgwNk94MmJ6Mg?oc=5",
+      "domain": "HDFC Sky",
+      "topic": "Fuel",
+      "seendate": "20261221T070336Z"
+    },
+    {
+      "title": "Corn Prices Steady in India and Europe, 21 Dec 2026: EUR 1.319/kg FOB - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDZTc3FaLVo4MEltV2tJY1AzSHBqTUpJMVNrcExiQUd4TkRjNVVLZXhWUG1CSWdET1FPaHdjZXU5UVRhT05wU09oNDAwVjE5dFNzVFNDWEtfa2R5cV8yT1ZEYkl0d2I2aUdONnpidjNvTFpnX0thNGtKM3hLeE03RVFadjdvOUZLclA5VnZFUFphWVdHZW5zdkc4MFhDS2I3WV9J?oc=5",
+      "domain": "CMB News",
+      "topic": "Edible oil",
+      "seendate": "20261221T054239Z"
+    },
+    {
+      "title": "Petrol, Diesel Price Today: Check New Rates in Delhi, Mumbai and Other Cities - Dynamite News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMklUaVdXN1RvdG1hbmV5eGhQLWFrU2UwQjhjeGJFTklLQk5UTXFRN1MtaFhQZURLOExyRlZzNnUyWE9VMzN3ak9LaUctc2Fyc2hDWFlQUU55QjBzX1JLNl9WTjdfZGRaQTR3SXMzdFJ6dmlGZFdXZ2dTQTFvak9tZm9qV0FwVUFa0gGOAUFVX3lxTE1XbjhTU3VaeXlHSDF5YURSWmdWenc5bld6NlUtaHlNdDFpVmhmc1V6Z1pGeHJvYmc5WmJ4eUZYbUNZbWwteTJ0bVNBUmxCZnZhZndkLTRmUW16bGJIMENvaEFwaTY2QTY3RFVXb3JKMzlMZ2tWR2dycDhQZHdyNnc1clYwdTF0Q2xSc0tNVEE?oc=5",
+      "domain": "Dynamite News",
+      "topic": "Fuel",
+      "seendate": "20261221T033610Z"
+    },
+    {
+      "title": "India’s Edible Oil Market: Steady Volumes, Rising Costs and Policy-Led Flows - Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWNuN081OWU3dDhhN1hoU3FGUE9VNGJZcy1VTm5SZy1aamc3OWVYZGFsUDl2SXFieEpWYzl0T2ZVTkpsT2U2UHFqRjRKaEVLTlROUEZaVXVLbkI3OV9BZkJ2OW1UWXBWZnJXSGpCNkNkVURmLTljRldma24zaGRTVnJtYmkxTUtIZDkyUFdXZ0hxUHJLV0FTeEN0cFdPMmVpbG5qZU9qT3pxUQ?oc=5",
+      "domain": "Maritime Gateway",
+      "topic": "Edible oil",
+      "seendate": "20261221T025434Z"
+    },
+    {
+      "title": "Another oil import is draining India's forex. But there's a plan to grow it - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3l1MUNkTG1iWWhRZk91eWk5V01HaTh4SXB6UkNPOGZjY2Z6V2tyeG5XTnBEMGpKRjF0RV9lazIzZC1QeFp6Z0JFQ1U5UDdKNG5yTjBRcmtoWS1xaGF0MnN6M3I5NXdsR2U0cDRNbjRSaF9reWVSOVZaOHQtS2liY3AtTVM5Ql83Y25xazVqNFUya1JwTFNaTG54YlVqbmtQTjVVNHRUUTJvR1VQNXZIZFJ6OGdwTWRmQXgxUkRJQWptZm1VRm1mWmZn0gHPAUFVX3lxTE5NU2hiaHUyTjBKVTA2ZTg2bHVsWGRvOEhhUDIzazlOd1dwYWtGR0czSHBiSUdoVmZNRVh6RjhrZlBxbWIyeUZqVUdwUzN1SEdoRTYyQWR6Mzg4VGtXRmZ1Mk9uQ1JhUWpHa05MTTZyX2NlM2gzb0xuS2pTdi1lTUhLSEpmZDUtRlBYc2kyc09sVERFZUJTZnlEdzFSc1ptbVBxQ0FYd0J0R2hSZ3dhSzY0NDh0MEtaM3Rkd1pTQnRvNE9ieEpjMGNpZERVXzZYSQ?oc=5",
+      "domain": "India Today",
+      "topic": "Palm oil",
+      "seendate": "20261221T010000Z"
+    },
     {
       "title": "Palm oil’s rally hits wall as oil crashes below $70 and markets reprice the biodiesel story - AgroSpectrum India",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUkpHeWZrZTFiQXpFQW1yenpYRDBUUjBGQXR5VkdsdVVvbjBCdWV3VDJZWml5RWlqTVZTV3A4dnl6bGpUazZGVkp4ckFzTEIyeXJtS0FYTUlOUENBOWdHcF80TGxyUXlRUFR0WjFQRG0xSjNMMzVJOVh1d2NFVktqd2JUNDdzSWZJMTlUbEVaX2kyTUVlRFkwMUhOZkdEU0xkOVczUUl0UmJUZE1qSG9UaVhOTzgtVjFFNnFzdmM0dTNUY2hVcE44RG9WbWl6dXpBZzIyUg?oc=5",
@@ -108,25 +143,18 @@
       "seendate": "20261216T083339Z"
     },
     {
-      "title": "India faces edible oil oversupply and vessel unloading delays at ports - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTVxcHNnMFM4RzQ4d0xGUmthMmV1V0lmZVlhVzdoQ1lVQi1Ed3hwNlhTa2UxOFA4UVV1cFZsRkRBcEhDVHBXQXRPenVlM0I0RWdmNVBGbXNBTWFuVE1ybXZ1bDdiN2FQLWowbmRKU2NkTk9LbHc0WXp3SUxxbmhTT1E5U3VabUJLQXQ3YzFSMHJOSURINm5LdWxRcWJObi13YXRJcllqUFNLQQ?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Edible oil",
-      "seendate": "20261216T062522Z"
-    },
-    {
-      "title": "Palm Oil Prices Ease in India, 16 Dec 2026: Crude Imports Rise - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BsZDFEcndVU1haTlRVM0lfeGZ5MVFtekpOeEp6Ym5nZ2MzQ3BsRGdaRjhCZ0wtQm8yZDJwby00a1A1bGpQQkktUDhfcUZRWXNCcXJnd2lIYTRKMTZlRDVSLVNUX2Q5cjNrTTYybkNkdFQzZ2E0Rnc0ZnBKXzN1dkhMS24wd3JnS3RGTnlMSDlmdDZQZFlz?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261216T054220Z"
-    },
-    {
       "title": "India Edible Oil Imports Up 23% in Nov on Crude Palm Oil - Rediff Money",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeE5ydWJnYUwzZGpTZEMyY0l2WWpvTG1FSkJRbWZkUmgtTTg4QUxiZ1BRRi1Fd1ZRSHRZdXVocko0WFNKdmVDSXVESEhHV2JKcEdySHg1R1M0blRBcFBLR1ZfZm9lZFpqQW9hQmw3Q0FOaHd6aGJQbVpaNXVBeFROOGJ3X01ueW9yM1B2UmZEWW0yX3BGaThTWTRrV0s0Mzc5ZXVWQ08yWHhUcTDSAbABQVVfeXFMUGgteEdqQVpsdzIwbkpZb0NkcHVoR1Nwc1dWUXk5SWw0STUtWlczOE0tZXR2RWlscUYtOHhZVWs3dEJkWVJlaFZnWXRqYk1GOEJIVkREVC1pUE5EZ1lqSDE2TDhvN2pKbnhnM1pUWkh0VmlFMm1ma0tfLUp0clVkRkQzY1lOdEFSWFoxWnE4VkxtMmJrLTFSMmhWTWxKWlk4ZG1DaDBYWmdsSzBJaHpCa28?oc=5",
       "domain": "Rediff Money",
       "topic": "Palm oil",
       "seendate": "20261215T111357Z"
+    },
+    {
+      "title": "India’s Palm Oil Imports Hit 15-Month High on Price Correction By Kedia Advisory - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTdYRzl0RkRUOXZzRXlhWFRVX3lZbTN0WGY3Rk9pcjlxaENtYlBkNFlXbkVlazItN1FBVmI2Z3Zjc1RvMWF6MW80WVdtMGlkWHNZQ0lheS1IWGFMTDFLSnd6MUt2dVNPajNIcjFSTTdBZXl2U3QyTzBNdDdTSFNUaXV0TmdJbzBaemh5eUlESkJjQlVVc3VXYlgzODJHRjNQYlMtQWZoYktDWmNWUlBBaVlyZDlpZw?oc=5",
+      "domain": "Investing.com India",
+      "topic": "Palm oil",
+      "seendate": "20261215T110209Z"
     },
     {
       "title": "Crude palm oil surge drives India’s edible oil imports up by 23% in November - BusinessLine",
@@ -136,20 +164,6 @@
       "seendate": "20261215T101824Z"
     },
     {
-      "title": "India’s palm oil imports hit a 15-month high - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdGs0MWV6M05nNzdUYm9YWEFSejVDa2dMSzFESDZKNWkwMnI4UndWNURwanFWQTBUbkk2dkUxZHVQRmJWUlJqMm5ZaWlzNnpaYTR3RUFqVkNrQ25rU3FaR2lTSk5HU3M5c2k5TTF0dm1nV3l0VXI0NTc4c1FFOXJTbXp4ME9IUQ?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Palm oil",
-      "seendate": "20261215T095814Z"
-    },
-    {
-      "title": "Crude Palm Oil Imports Rise 53 Percent in November as India’s Vegetable Oil Imports Decline 14 Percent - RuralVoice",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU213RjZHSTcyTVNKTHNuNlZuTWVjMDJFV0dEUDB3ZlZUT21iaWltN0tUTmVZTWNQdk5FeUNYbUU2TEdmYXA2RlpCYkJTeXpaejN2SDBBbXp3WFdaTzlKQ1ZRRzNBenZ2WVdVMk5senM5WXZFNXZJNVRIQ3N4a3MzZUd2Ql81Uk5pY1JXUXB4U1pvTHp5aXg2SE5STlh1MkpueFR1M2JMcjB4ZnBoMXdWd0xVWlZ1UFZEUU1zNlJqTk1ybnBnZVdzU1R5Tm16ejRpVmlxMm1GWdIB3AFBVV95cUxNcFh1QlNYc19lUTFzWDhNQ0syaUhnY2xrM1BOeWJPeGlzckFMSnRNa1hPS0F0cHNrUml0blc3RFdmbzVKZ2ZhMW5ydldndGFPNVk5dzBmYWd4cE1iMTlOcHYySVZSeGxyNFVfX05jTVdsMmk4Y3FPeUktS1JWQm14RFBYYmszZjhJd3FqVlRZQTM2SXhpa1lrSk1ST3dfbVZQQlNrU2RfbFdpbEtpQVhmc0JNUmNKUEpiZk16T3RrOUhFQTJCdFFQcHZzbXMyblpXUVZjQU5UVHRZeVlz?oc=5",
-      "domain": "RuralVoice",
-      "topic": "Palm oil",
-      "seendate": "20261215T081100Z"
-    },
-    {
       "title": "India's palm oil imports hit 15-month high in November as refiners shift from soft oils - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaDMtX3hlc1BBVjY1LW5nS1FqQ0QwWDVKLXhHX0dRQ0s2cVgtcHYyTVZFSi1LLVBGQWU5ZkhnLUY3RnZpU09kMjZxekF2aS03cFVVV0pJVTNuRVNPLS1uSFJjSEtteVEyRG5WdGZPR3ZnRXdQbFFOaldfN1dLa0hpTGlXUGl4N3RXX182R2dyQWxPV2RhcTlDR2lfbWh0R0x5UzJROUp6d3VnVXJCVXNBSE93c1ozTHl1Qlh4ZmI3am9zYllpcWgxdFRiVTZzQWJzTXh0UG16WG9yMVNRbzI0WXlzcThkbFJxRHIwNVhNMWdfYUpfeFlnRG9JOULSAYICQVVfeXFMTWhiZVotNTZFdkstNEhuZDJxeEh6RU5tcFVJWkVhUzhYUmhGeFp0cEFBaFdSSU82czItMll4ejZiOWdEODZOekluZDRnbmk3TkQ3cEhIUlUxNVVDczhmR2FwOE1kM0x0YnJuUW9Bbk9MQWZ0ZzFZSDZfcW1wbWRaa2I3SS1oSU52TG5ycmVqc2RnTU5mdVN1X1pKWlJxcEs3NDFGUEFtT2gxbHhNZllaV3VKU1E2ZmtDVEtjb25wUlZyTUk2cHh2VWFKUlBWdmtmd0tQcS1nQm51c003Mi1wcTQ1QmNGUVQydmE5bEpOTmlmTDV6WGYyX2s3THRVUVpkUVdR?oc=5",
       "domain": "The Economic Times",
@@ -157,23 +171,9 @@
       "seendate": "20261215T075432Z"
     },
     {
-      "title": "DEPARTMENT OF AGRICULTURE LAUNCHES MEGA OIL PALM PLANTATION DRIVE AT CHUMOUKEDIMA - DIPR Nagaland",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSm9BclpkQWpOQm1nUnVVa293SXlDeUhrcFl5QzhvWE45dHN6MFFrX3ZNUTRoZHBiU0tPVFVSQVdYOTZFdGREZEhnXzRucVJoY19EVU5sdWpYR0pzRWMzTmJGbVJBWS1QQzMwUWxvR21oUVdqZ1B4bmJ6Nmk4WFhsZjU2WG82bEhHcXJOUnR1S09WU28wVktyNjNHZ3laT2ZHalNia3ROUHFXUndrUkE?oc=5",
-      "domain": "DIPR Nagaland",
-      "topic": "Palm oil",
-      "seendate": "20261214T080000Z"
-    },
-    {
       "title": "Petrol, Diesel prices today, December 2: Check fuel rates in Delhi, Gurgaon, Noida, Mumbai, Kolkata, Chennai - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQVpkX3phcUkzZV82VXE2OU9WTU5KMEttZG1rZ0FOYkIzb3JVc2pjeE5TVGpWUmpzbi1tOUI2WFFvYzA2ZXVxRGY0d1Yxam1WblJtdFlKZmtJd0xxakdWb29KNzhLLTl4YmxxZ1llSUZ0bE1iMkVhaUdNTWVOeWtfcTgtUGRXZDlKTDY4U3ZTRUNHSmhnZGN6VU9XNUEyZEpoc3Rwb1ZXczRMWDdxZlNDVVZfZ2RKQmZCRE9aczM1VTdMUGRjMnk2ZkZZMExyaEppejE2bnFOcU5XU0FnOFZSdVM5SGcyY1AtTElQdw?oc=5",
       "domain": "Livemint",
-      "topic": "Fuel",
-      "seendate": "20261202T080000Z"
-    },
-    {
-      "title": "Petrol & Diesel Price Today, 2 December 2026: Check State-Wise Petrol and Diesel Rates in India - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUlTOUtIbVJaSXRyUnp4a0IyWWlLZnhYZ1NFWGp0U2lXTGplSVlheFY5NEg4SjJCdUc1eWJ4WU9CLVdJNXFZLUtCT2c2VHVoWDVzSjRvb3c4VnNMd2tWMkZGZ0NLb0ZjVUVkZzFMd0ZWUWVpalZMQWU4dDNRNkhWUXlpQ2cwclg2aWUxcjdNZmpHd0NlMXhGT3JhN0w0bTFBTGZrTEpXUWRjQjJFd2JBOVQ3Y1l0ekROQzBWSEQ4T19LcWJUTlJ0SU5KTlFPa081V2d2b0pfNG1nUXVMNnp1OWxR0gHoAUFVX3lxTE41Mlk1VWFMU0FYQzg0QmQwcERmRjFEMXhKZmxEYUd0T3FmeVpqN0o0UGRIai1jSlBhaHo5Vm42SFpYcndVNmJjcVZsb2NtU05ublg5dFZYeEVBVUpuSE43RG5BQUVfM2RKdEVSLVBJREYyd2hsczZMdVV4dkRRRHctb3l4eTBQaHlKOWo5YUpGOTRkdmZZc05yYjl5MDdXbEVjRUJVWlIwa2poV0pIbXVqMURpMzlRZHdjcy01NkdBMWM4SjBZSUR2NVdfMXZTRkxCM2d5eThrNFNUVkRTc2F4cTViVGRRaUU?oc=5",
-      "domain": "Jagran Josh",
       "topic": "Fuel",
       "seendate": "20261202T080000Z"
     },
@@ -213,11 +213,11 @@
       "seendate": "20261123T080000Z"
     },
     {
-      "title": "India’s Fuel Prices Rose Just 7% in Four Years: Hardeep Puri - Sarkaritel.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2V6cFJUOXRCMTVlaUpiVzk0bjgzVEstSzFYTUptMUllUHFTWUViLUFEU1E0TDNKVHN5YVBQQUs1QmM3ZGtVS25XQlZmcjZCM3Y1MzNfalhVXzgyWS1vaDJ1Nk1fenZDcTFvaXdQYkRfZDhnVHpGYkN2QXlUVXZ1Q0tJaEdWWW1wZkxrWQ?oc=5",
-      "domain": "Sarkaritel.com",
-      "topic": "Fuel",
-      "seendate": "20261123T080000Z"
+      "title": "Does Diwali actually move palm oil and soyoil demand? What the data shows - Fastmarkets",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzVieTljQ29GNVZETUNYeVVMaE1YNkNlY3I0NnBMSHlHSjJKajdOdDRhdG5CSXBpajJoQVRfdjdOMkNqZ1hyN0VJUVZ4MUJDYXREQ2g0RnZENFlzWm4wX3pYaXROdndNR2hPcm9UcVJxM1pFUjJxejBwQzRxU1d4NXhIMkJUNERLUFlPOWhWU08waEhmR21IUjg5b1pJRGF4YzlTd1Q5Vlc?oc=5",
+      "domain": "Fastmarkets",
+      "topic": "Palm oil",
+      "seendate": "20261013T070000Z"
     }
   ],
   "alerts": []
