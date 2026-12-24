@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T19:25:42.956996+00:00",
+  "updated": "2026-12-24T08:09:31.710819+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 179.384,
-      "change_pct": -0.38,
+      "nav": 179.8114,
+      "change_pct": 0.24,
       "alert": false
     },
     {
       "name": "Nippon India Gold Savings Fund Direct Growth",
-      "nav": 48.7985,
-      "change_pct": -1.1,
+      "nav": 48.9862,
+      "change_pct": 0.38,
       "alert": false
     },
     {
@@ -31,25 +31,60 @@
   "commodities": [],
   "news": [
     {
+      "title": "Argentina Replaces Black Sea as India’s Top Sunflower Oil Supplier - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTU9sZHViLU81UzJZazI2ZkZxZzJzVklrRTltLWhMb3JQVFRrdEJ2cnh3Rlg4VUFBSW5McDlJTm4xejd0T0tianZVYVU1X3RjRnJxVzdlYUNhdTFCaTNqODdRWm56Y0txVU5aa181bHFnLW10MlJ5QVBDT1g0WUV1aU1jb1hKSXhqSWJSemNGdkhnaklwaXg3ck04Mk9hRi1lUG9XdEVHV0hZRDgwaXNHTA?oc=5",
+      "domain": "ChemAnalyst",
+      "topic": "Palm oil",
+      "seendate": "20261224T072257Z"
+    },
+    {
+      "title": "Nayara Cuts Petrol Price By Rs 5 And Diesel By Rs 3 Per Litre Across India - CarDekho",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEZoOVhsX3FfbnVVaUpOSlp3aFdwM2pIYmdEMHRkeWlnbjNvbWt1QWhsVElmOUtxWWRjRGZpbkRGTThLLU1Ha2lWclFzaHI3VmpqLVFNeHhtXzlqU2FqSUZmVHFidGNYQzNsTm1BM3FoRHViX1dXRXBUWFdsZ3ZUWm4tWF9ULUhqS2tFLVo5MGh6NzJCQVVvMXBiLWJNamdUSHJldnBCZkxidEdlWEhscEJVSkNXOXRKU016c2hQZ9IBxwFBVV95cUxQdlB2QW1qYXExWGI4Z1ZfQUhWX085V3JLd0dUZzFUUEdwYmxDZUFXdU8tOERIMGcwMTREVG92WlN2aFZDSWZZN0FTMS1yZlZ2UnZoaHFmX1VvMm1ILWhEQlF3bUZYanJ4SVpxTTBtQ3J6TmRESjEyQ0c1a2F6T0FQUFh6RE1lcGUxT3hFR1ZZVk96c2J2cXN0MGtOWThMQ29TbFNIVzlhUEtVY2Z2MWpoem01blJJd2JXWlpxWmd0UXkxcG9ZaWFV?oc=5",
+      "domain": "CarDekho",
+      "topic": "Fuel",
+      "seendate": "20261224T062400Z"
+    },
+    {
+      "title": "India Speeds Up Oilseed Mission to Reduce Edible Oil Import Dependence - CMB News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHd4bHN2bjZJU2cyUzZNTmtEdzU4QTRjTHJGTkdOZktrYW02R2w2WDg5eWpoRGZYTWNpX0M3RVNMay1oQ2hYdGc3aFdjbFJ3LVNkREJfckJyeTZ6VVRlQTNVc01DamQ1SnRBMnowR05GWmUwZm55NGpoRS1KSFV0bXNKYjVsRHJZU1ZUXzdEWWVfdDY0M18xZEsweTVadWxuckRKYU9ORTM1UQ?oc=5",
+      "domain": "CMB News",
+      "topic": "Palm oil",
+      "seendate": "20261224T054134Z"
+    },
+    {
+      "title": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 24 Dec 2026 - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSVFfVHo3SUlWVlp4NGpBS1JpTDdXTzE4bWhjRG1lTjgtUldwcnVnd0p2Q3RtdldSbmJGSEtqLTlXTWw0dUhsT2s3OF8zNFBoM1Fwc0FmVG9DWklENEtGaFB4NEQ0SnlvM2g3YVJfY3Z6NWlGdjRGZVQ5eTBHTU5DaHFNd1RCZGo3NndPWXdUQmdhQ1lQQVVZeHM0MHFRdWM5SUQ4TUpkUl9JdjZ0UXJJbkpuWWpTTkZ5Vk9wclE0MVc4Mk9Hbl9EX9IBzgFBVV95cUxQanA2cGRudnBRV1h0TE41bEZrQ09NM2ZQMEpRaXgwanhROVM1ZWZRUTBzc2dRRHV5SDlpLXlrX0RGRWl3dmE3SUtlM1RhR3FESFluSDJEVDhTRFlYYnFYbDJ2V2JBUFh4T3cyTGpKSEd3RW9LN1lWXzVkWnVBMTA4ZzU4ek90WjlHd2VpazEzT2NCS2trTk5pdkx2aDR3X3lBbFdjaTlyNlpoeVl0Wm5HYTBOV3JCQlVmUlFmUEJKQlJmaWFCLW41T1JrMDFBUQ?oc=5",
+      "domain": "The Hans India",
+      "topic": "Fuel",
+      "seendate": "20261224T045959Z"
+    },
+    {
+      "title": "Food body IFBA questions health claims around ‘no palm oil’ products - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQb0dKdVFyWE1TR19oemduUVl1QmoxeDFuRHdGT3ptdUp0NWEtZWUwNnlsVDNDUVZrSGIxdWtSdmhmWDJ0UmFuSHNscTRrUnE2UFhGbWQwaGRYMFQzckJ3QzVCUDU3YldvbXFHR0F2b01hWk5NNEpJQ2QxWDk0UHBWMWFOc2wzS0t5aXExcnNGUUV6SjFjUlZwUkgyd2ZKd2RkbWU4UVNIc0o3ck5OYmlVTzNGRE41cmlMa2JvTmRKOEYtRlhhV1NKVFJOeEt6a2p5MmRzUTJsLXo0RXFPV295WEpqbnpoUURNcFNNTWVLTXJGd1NOUi1MQ01XNjdYUjBrQmJrWV9YVUdGbFVUbE9xSWVNREdHbXdsc1ZWRlVfUXRnUWxWM2REUUNkY2x0OVNPbUJkRTlrQ0tWM2U4TVhvTUgwbDZkbW51SnJz0gHnAUFVX3lxTE1TUG1lTHlrOG5qTmlKbjQ2V29Rc2wtV0syQXhpQ2d6NXV6SXZtV3ZlcEJ1bVY1dHU3T2o5d0E1RXB1cmhvanRjQTFmSE5fZzVzdlZNVndQUlBPTlY5SHM2UnlkMi1SWkFneDVXa2t2WUw0cEs4bjg0b0NveVZOcW5uS2pleWpvVWFJMDIwWTFPdldhaXZWWURaWnBJQzFJTFZfY2h5MXVHNnB4VGxGYkZyOTNDTVMtSmNVUTYycTBRSTZaUXlselAwZzF0cE1TSFNaUVhWUTdIUjA0c1pDYWszaUpySEY5SQ?oc=5",
+      "domain": "The Economic Times",
+      "topic": "Palm oil",
+      "seendate": "20261224T044656Z"
+    },
+    {
+      "title": "Petrol, Diesel Rates on December 24: Check Latest Prices Across Major Cities - Dynamite News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHdqc3F4dUdpcGdBcEJfZmNWdmRlZUZnb0k1LVJFdC0wWmRLMVEyNUR6QWJpVjZzQk5fMGNqd2NFcS15T1ZucWhNWTFLOUJvWVFYelVNUl8takZVNlZ5SElOYnFJNi1GMDJ5RDd4NkRyMmNCWFlMTm5udDI3NUk1OENsSVFLcFHSAYwBQVVfeXFMUHVwRUNfbWhHdmtOak9ZSGN4ZWQzVU90S0hVMEdHelRtQjVzYTJMR0pHNDhRTExVeEtUVnNEN1F6a1VTMWxJeVRMQjVIR3RINDg0LWZVazFLU0hOb2wwMW9VRC1yOTdLalE4WE1GUzJ1aVN6Tm56Vmt5NEZocVVLdVZDMXpNM1huQmJ6Zk8?oc=5",
+      "domain": "Dynamite News",
+      "topic": "Fuel",
+      "seendate": "20261224T034642Z"
+    },
+    {
+      "title": "Staple shock: Sugar, cooking oils, onions turn costlier, squeeze Maharashtra household budgets - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGxXaWx5Z2QzTUotWnNLb1kwVlZkQ0VBcFRJbV9QYkYwMFhOcnpiWW8tN1NuTXdhcGZiLW9BRlZnSTAyWnd6dFZZT2U1Y2d1Nk9GZFp6T1QyVHlQcUNPRTR0RHFTMkxVS2tLaWNmMVZBQkxMWlRYdVpIWFlLWHRORnhqT3doNDZfWnZQUjFQXzRHbk1kT3ZiZmwxWEVEYmRJQmFhV2NSRklCV21JdF8wV3pxcmJxNnMtRmJ1WV80WjRVdmVpaWRGNU9wQVJIR2xkVzVTYy12Yzl1OEoyWkl2QTkxSVBIN3RyYV9nQ1RKR3JfSFN40gH6AUFVX3lxTFBWSGhoTHZrWVJMX240U0FSeDBlM2RHZnV4LUk0RW5UNW1YOWpxUkp3Vm5SUG9hS0N1a3ZQRmJ1emdub0NoS0d5djJJYmRvSzF1aFpJazZ5ckFudGhkd0h6QWZ2Wm9yWld2N1dUUHJpeFR4c2NMVUlKTmdCUmRKdkFhNWVEcUZwcUNYekUtTFB6NTEzWDZXY3pFVXhHODFJVmRfdVpQYnNkVVE3Ujh6X2xqeklhdXYzckZnelNjNEU4MnJoOEZMRk1Xd2licVNXaXl0eTdGQk9MVDBjUGxtaGEyRzlhT2hiWVRROWpveFJqbDZ5b3NtYWVob2c?oc=5",
+      "domain": "The Times of India",
+      "topic": "Edible oil",
+      "seendate": "20261224T002600Z"
+    },
+    {
       "title": "IFBA urges Centre to curb misleading claims on 'No Palm Oil' food labels - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzRCOXVQOHZSOWNBMUFpeWZpS2lCdnJpazJObS1SR2JhS3lfb1o3TzFBYzRVQ2hQdV9wN3lHUXZGeEtKUUdmR2FrT2xFNHlZdUloQXNWTzVPdmQxZXpkMlJwUEJmYVhLSTQxZFVLdjByemF4dFUtSHVUMUFUcDlEUThUVENfZ1pVZWlHTVBCbHA5YkxJOGVhUGpyMGlkRlhFQkJIVF9wWmp4dG14SW5uVEd2aWRSMi02ZS1LM0Q4VWZFYnh1V191ZndSdHFtRFZnSjQyRNIB2gFBVV95cUxNVzNETFZaZm9Ec1lVTC01MzBIOEtnSGhoeTNwSk5HVDhJTE1WZmJWcVpBcEhQNWEzelJVaFJrdDR2VFVSNU1UcjRKV2d4ZjdhQV9xV1pobmd0WjZxeUJ1R2dkem9hc0tMajdyVjFLV2Nud3pBUlZnYmFoQ0VyVlgxZlFFX0JuX2VqTGo0M1VRWVNNdXdTQW9KTXlHSWZsX01mXzVxZnZ0TTV4M2ZWWHdjRkFDdXNKNWwtMzNiY0NDWjdjMFZSMndMTHlDT3Nfa0ExYWJXTi1nTlBxdw?oc=5",
       "domain": "Business Standard",
       "topic": "Palm oil",
       "seendate": "20261223T152657Z"
-    },
-    {
-      "title": "Nayara Energy lowers petrol and diesel prices by Rs 5 and Rs 3, puts attention on state-run companies - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUF5R0haS3c4Y2h4WW5lZU1JdkUxY2hNWXNaRW1KUTBWM29Oa3BHT2ZTVVFDZmNVSHcxRHE4YXlDWEhLd09ucEVZS3gxcW0zMnotMEYyeG5ocGpnZG9XZ2tac2pRWnVTclJJb1FQeHpwS0lza0dUWGx0UDU4U0R4dk4teG1YY21FUTVCTXlrVXhwbW1wQ0pPTG5nZVpFQmFHTGw5UzcxWkczdWRzX3FkUmZwMG1MX3ZtR29MUjh1aWZNWjlRdVlFQkVRRG4ybTU4QzZvSzJEbTfSAdwBQVVfeXFMTTBZcHR4bTEwRnlWdXNiUmZJTEUtZ1J2cnBvTldCekVzQUpZdUlmMFh0dGxCTDhEdFhXc0xKdnpfcE9JcFFmaW5LX1B3SWNwVnpESjY0VDhKMEFSUlFEaHI1VGdSQzlpZlJrMnZzSE5NUjE4MzZrcW12NGFZODdCZ3QtTGJ0NXFGOURrcDROMl9OeVBWejN6bVU3aDhUWjF2em9oT2xmRGZPYmltOTdiQ0Y4MW5uQTlkcnRJNTdPcG41eTAtdWtRcnpJdFVfaDJyU3FYT2pqUU5ialdHVg?oc=5",
-      "domain": "The Tribune",
-      "topic": "Fuel",
-      "seendate": "20261223T132050Z"
-    },
-    {
-      "title": "India’s ED uncovers alleged palm-oil adulteration of ghee sold for ₹350–450 per kg - Dairynews.today",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGVOeXhoclljc3Y1SVU0ajlyN05SclZKNVh5SkFZX0EyYUNyZXRUZVB5NEZCVWZ4YU9iUDNsaENSWC1aRzFhVEMxQklEWXczcGtZSFNfNU04ZFExZU80bnhhbTRaTEd4T1lXYU5jd28tQXNoSlA4RHVNTmJWTDdYZkQxRDB2dWFrdFJyTjRLN1RJMmt5OExIcXBvUTJPX3JrOEFfeExuSHhYb0RBVFJLZ3dDRjlkUkNrY1BSa1lsc0Y?oc=5",
-      "domain": "Dairynews.today",
-      "topic": "Palm oil",
-      "seendate": "20261223T092915Z"
     },
     {
       "title": "Nayara Energy Cuts Petrol Price By ₹5, Diesel By ₹3 Per Litre - Sarkaritel.com",
@@ -66,32 +101,11 @@
       "seendate": "20261223T074143Z"
     },
     {
-      "title": "Petrol & Diesel Price Cut 2026: Fuel Gets Cheaper Across 7,000 Outlets; Check City and Company- Wise New Rates - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbGZ0a19fSFNRY3F4QTBKbnlXZ1hGbklKTTJLS3IzeHo4dlZ0VXpuWURvbW1oekJ3ZDJaMWpaOGpHb01IdVNIaHZRalB0OE5scjJWQThEck9UNjlBNkEyU2xzUk5NR2E4b1dmUlZ6alZZVTM0UmJVSkZOLS1ybS1ILVFGVWRfaWwzMWw3Y2dVaXo2ZFFxc1pLZUZvM3B4VlM3V2dnSy1ZcXFic3lDcXZrMlJ4enc2bmpNZ090OF9FOC00MThGNWdWQmIzUUdweEZpS0RVdkNkcUpyX1ZURDNkNDlDUHpRWXFtTVFFMkJLRDFFUi1LdUpKdDMxZkpkUEZGbmlCMFk3NNIBjgJBVV95cUxNLUpsNS10MnpQeWlXR1VqclY1MmVTV2lNODIyenZxQ21BYWVWcm9SLWY3RGFwdjJrY2pzdmhKb3Y2cGl3dVczV0ZIQjA4OExBdzZXZHZTcXhiMnRFNHdFQVViZEZaUUR0djNBUm85djR2d2ctMF9GbHQwbTRmXzdMQm40X3pSaEczVzg4S2k2SlJCS25wSGVjN1dpa1lHWW5zLTBRbF9fNnF4VDh4TGFGR25GRlJ5OGMyQnRYUnJCSlJuY2JFUEFBa1lUWjJlbjR6U2R6SUxFX19nU2NQenQyU2ptUkxLM0d5RUxIVFdIVGQxdElfbDNXcEFRblpNZlRTYWtUNjFTeUZ6ZHdfRWc?oc=5",
-      "domain": "Jagran Josh",
-      "topic": "Fuel",
-      "seendate": "20261223T072959Z"
-    },
-    {
-      "title": "Soybean Prices Mixed in India, 23 Dec 2026: EUR 0.82/kg FOB - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVNfTXRCT2h4U0dIcXp3NTR6dmNXYTA0aUVNb0JRR25hNXJzSmFuTWxhQmNuNkh2R041dVhBMlU5OHdBREo2eGFpbFRnbmN4MFNVZFhpOW9VdDA0N05yOG1LWW1zajFuWWw3dHVEbW80MGhxLWYyYkJiQ0xxRXIycDZmRC0wUWRxOG1GZVY3R2xETEE?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261223T071447Z"
-    },
-    {
       "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases - ET EnergyWorld",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSndGMGpoWFdjakZod1dteWJ0VnkxVm9rVk9ZRjNSaVVSY1hSY3VVaUNaV1NUTkxzZTZmVml6WUs0Wk9lUFphUE12T0F0TnRLQ2ExRmhKVVFjbzl3bkJrQmtsN3liNlNFUmZ6bklZNDVfcUVYdDU2WVpja2toVjhxaUIxQ1ZPSU9DX1hXTExjQ0NBbDE0eDh3czVDb1hhTkg5dHVsdTlVclZha04wMHFsTUNENDUxZnZtX1lLcXBTei1mc2hpekJObzBDN2VSRXZpSUFRQzJMZUgtelI0OXdkUkdiY9IB6AFBVV95cUxOdE5YekRWV0RvU0cwRmxQQ3E3QkJ4VnhuU04tcUxMOTlMY05JdGw1cmZUZDZBS0c4M2NFcFVsYU5wVjZHYXlYLVg4cnhuVkI0VW9pel9RREVJd1pSb1lmdDBXMlhfaHZxT2hZb0xHZURTX3l2N1p5SndmMnd1WHNPVGJWcW9XRi0wYVp0dUpQU0FpTGFEdFF1WTZuZkxQVktmeEZqZ3ZEanZ4c1Fmekh4Q0t4ZmZ3T2YzRjlkb0QwSE1XSWVVNlZpNzNZVWZWUTVTR0lNMTlyMTZfRVhxU29GT0FuSXduQVhz?oc=5",
       "domain": "ET EnergyWorld",
       "topic": "Fuel",
       "seendate": "20261223T062000Z"
-    },
-    {
-      "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as global oil rates ease - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHdOU19sZ0lsSnZMSEdGWllaZ3c2RkFPbER0SXpJUFhRYUZ0cGVnRGw2cmxtSVEtV2hEOVBhWGlRNWZWcUtPYjB3Tmp2Y3ZuamhaOFpNRDZRYnNva0EwMXo2Rl9KMklHc2xEZkcyY1JTbXpkdGludFhWLUVDN0N2WFlRM05JOG9VRlhicU9FUkQyeHZRX2h5Y2JGU0VEVWotSnM1NERiTHYwelNYTFZuOVJhQjNydmtOcE1RalZGcnNNNDlCTVVpV1UzRXBpVm_SAdwBQVVfeXFMTW5BckZYTHQ1X3lxZXo2alZRX2NjVUVCa0NxeWxyQnVrSUw0bjZoOFJvTHE2RV9ucHZ4YjNPVWtLVkt4Mkp0TlpiVGJJN05MRmJmdnlpQXlqVVBNa01OeXRLNlBMTzBnZXp0MURaRFVBcThDMG1EUXIxVnJXN2N4cVJZQ0s2S1BSWTBXU01wVTVGUjFtRnd5b2lTVU9VLVZEanZvUW9RTjNmaHAwaGxYakNjd3pSLXluY01XaVgtRDFkY3p5VkJmM3RPZ01Lb19qRjdKY1VWZ3JuVXJNaQ?oc=5",
-      "domain": "Fortune India",
-      "topic": "Fuel",
-      "seendate": "20261223T061334Z"
     },
     {
       "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3 as crude eases - India Today",
@@ -129,18 +143,11 @@
       "seendate": "20261222T064606Z"
     },
     {
-      "title": "Palm Oil Prices Steady in India, 22 Dec 2026 - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmpyenRvUm44X0NiN0ZMNWhCZnZ0TkVrd2QwMl9jUEc2cW4xV2xHLVJ3eU11Zl9fbkFsQWJIRmx4dVVsN2VhY2FqNFQ4T2kxd1ppYndUOHlVSXRNY0JLcExURFByU1V5MDVORzJMRVBGWkdWQzQwek53emtGRk5CV1pNWmR4bUNCNWc5SndwTDNwX0EtSmFV?oc=5",
-      "domain": "CMB News",
+      "title": "India’s customs tariff value revision may boost crude palm oil imports - УкрАгроКонсалт",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXpVaFRIaGx4Y0lSdkY0MlhBUEgwSElCSjRROENZcTk2elNmQ2FpTnEzNG9lclRvblRIN0VzQmNPdW1yaTAtVTY5OXBpUWxudS1ZNGdTY1JrUUpNVy1QN29YZUhJMXVUTHdNbk1GN0UtTDItUmI4Ukl6WGRDSlRyeGZnQjdQczQxaEFPRTZjS25uS21NdkdzQXFWQnZjd0RmWXdQUnRKT0s?oc=5",
+      "domain": "УкрАгроКонсалт",
       "topic": "Palm oil",
-      "seendate": "20261222T060912Z"
-    },
-    {
-      "title": "Palm oil closes at seven-week high on stronger rival oils, crude - ET Retail",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhPbzJvX2lqcTlQdnE3a29KbGh3NVVzUE50RHRYV0NLeUNqaDhwX2FXaG1GeXhZenI0bldvSHYwX1BrRDZPMEVpZ3NNcDh1anlVTGxsYl9mTUNUWmtaLW9IUDFwUkZYeVlZY3VpLThZZlh6dVVoZHVLMTNJZW9wXzJObnpRMFVwS2NaTU5aWjJjUzVuajVKWkRZSFg0ckYyWDg1NjFLdDRmaWlpZXdUeWV0YktKa2hjNG1CYTNHOGVfVVd3aFI4TTJhUHJGaUstVXViemhmdmlQM3NQaXJ2TldLdjBuWHliempTMjlkd0FDOEx0NHhqUDJsSDJ2Q2M3YjBoMW5pM3bSAdABQVVfeXFMTzdLMnRIM1k2cWRORFVkTFhHcFBmeW9hc19taFVMTzU2SlYxUEtNd3d3SFV5Zi15eGtQYlJ5SDhxUzhlTDBuc1JnUDhrT01aaDBTNzhRSVlQRE1Gb2ptM0QzQ1gzVlUyQ3E2RWVKSUZVRHJYUW9OOTcwSG56RXBWUFBEREp5MHJpZ1hHcElic2JmUWNuWmZkT3UxWU1rX2d2VWJ3TzR6TzJlRTlCM2xPT2MyWXdReXVrMnJIN2lxRjRaSGtJNnlxZXA0YXNZdjMzZQ?oc=5",
-      "domain": "ET Retail",
-      "topic": "Palm oil",
-      "seendate": "20261222T034502Z"
+      "seendate": "20261221T091017Z"
     },
     {
       "title": "Corn Prices Steady in India and Europe, 21 Dec 2026: EUR 1.319/kg FOB - CMB News",
@@ -178,13 +185,6 @@
       "seendate": "20261219T115928Z"
     },
     {
-      "title": "Biscuits shrink, soaps and shampoos turn costlier amid rising input costs: Report - ET BrandEquity",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQUktsM2UxZk80MnhUQjFoZEVhQTkwRkJYX05KZXNUVk4wVFRYcWN3cEpiQ1BwZ0swNmtWTS1uOTZTX09DYXpPa2p2LXI2N3pWZTJKNElHblR6dkRiNnBEbnBhQ0VPUHRzakRqQ0xjSXpVMWoybGd0cTh0MXA2MF9ITHBVUy1fb3Bvb2Q2aVpLb2p5RF9qUVJZeUpsdW1NT0xVX1pmVVlQR2h6T0JiQUI1cnhUUU04eC1FV3pwcEJCVTVvRmxSV0dIakxlYjdNLTMxamsxWHRyWDM4ZC04THFacVpaNzZzYmxjY0taVDdidEo2TnM1aU1UbkgyTHgzVmpkR1lFRXlGZlFTRVk4WDlpQUR2NmZEd2liQzJVcllCTlVuU0s2Q21PZmlnY9IB9wFBVV95cUxNS3lubU4yaWVRWXo0c3VnWWJLVG1VSGttOWZjaHFNLWJMT0ZGRDBCZGpCTVVfYm4xMmE5aXlCVm1zMnVnSWJpUktmanFpUXRsZTI4SUcyMlZRc2ktOS10WFlsU21GazFOSEpWRWVOM2VGUmFDaUJTWUMyeTFuLVJpbkJfdzExcF8tNlZQMnJaWmVjZ2dMd3hPenhPcE5OTmFaVlBneE1ldTBaQ2o4RUNaaS1Rb1ZCamFvckI1cklTcENfUno3aGkycmktRUdDemF1VWh4OTNFamo0WkFkVDgyYkxTc3dwLVlLSDhVcGthMGRacmM0bDhV?oc=5",
-      "domain": "ET BrandEquity",
-      "topic": "Edible oil",
-      "seendate": "20261219T090751Z"
-    },
-    {
       "title": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY0hKaWdoV3FnV3lqRFl6UmNFM2hhT3JWSjg4amd0TmNyVFFocEFQRF9tT25ZeTQxUnVxYjBZRzZZYkxfU05IWEJ2TV9fTXJzMG5rbm13SS1HR0FwTEEtbUNrdEJDNm5JUDNjTFlxaEhramZpT1pkdHgwUXI2WGRLbmFBX3VKNGxkczlvZjE1ai1XNG42cncyYUhWYmg2Ukd4NXRfZGgwb0JZRmhURm1lNm5uUTFXX3V0NVREaTlYSHhmMWF4d0FWNmxaWXlUeXVNeEhaetIB2gFBVV95cUxQc3RNTFRpTE9weDVEQXVlM0U1TTlSdHd0QXFnWmNCaUNfOFRJdy11cUlWRG1CemVnV2luMzNfZk9zWHhXTmJSSl95ZFlHMktFb1B5eWMyRU1rbVgyd2pYSnByNXNLV2JNVHE3bUp0OU1TR0h0SEJDaHRCQjExdTlxT1JhN0I3U2g4Sy15VzUzaXpiSHdueFQyZXJJaEluMlM3YkJQeVBra2hGbFZwOE52bEY1OV9tVWRhU2xhWldKcldjaU1pbTBQQW1INmtTY25VUUdId3VkUjk0UQ?oc=5",
       "domain": "Business Standard",
@@ -210,14 +210,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN1ZENF81aEFRT0EyNVI4NUhrTGRxOGpoWXA5b3pocFdYSVN5Z1JaZVN6ZXczeFlNUlZCLWt6SlFhYU5uSGlyM2FVbWtfVk9YajlxU09mUE9OTU5wWWNCTjg1aGVTSThQUWxXN1hYOWRrNXdIN0dGOUtha0N1SzkySEo0QUx2Ykk4b0xRbWMwdUlPVXJOS2pSaTI1amlIV0hFeHpQTEMwaHRGLU5jWXV3c1JFSnI2b2VUSWlhZUFZMGNWQzd5YlVGUUJNYzJFWm5uX21OLUVrWDRLcjdzcjl4MlZrMEoxT0V30gHvAUFVX3lxTFBacTh5WThlZEZ6c1kzMGctUFNwOE8ySHhQRS1WYWlfcHU4VWtTVXB6S25PdE9ZNVJtWHhCZV9QaWdqMGZXQmJZYVJsU1BWQ0VUcjJCWWFtSTBxSHJFdjczVHVoV0M5cld4SzNvSHdQa1c3SVhDWXRqUl8yRkFMRzNQTEFGd2FCTHM3ZnFwMmQ4a3RESWVpRTk2cmg0Y1lZSmJtNzVOb0QtV2QyYVY2LXVLLUxLNVdaMkdaVGdfeFl3bEpERUU3T3Z6cGJZelBWMzVRdDNyN180eVRRRG54RU9xZXhYbGxlbkl0RlE2STBv?oc=5",
       "domain": "BusinessLine",
       "topic": "Palm oil",
-      "seendate": "20261215T101824Z"
-    },
-    {
-      "title": "Does Diwali actually move palm oil and soyoil demand? What the data shows - Fastmarkets",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzVieTljQ29GNVZETUNYeVVMaE1YNkNlY3I0NnBMSHlHSjJKajdOdDRhdG5CSXBpajJoQVRfdjdOMkNqZ1hyN0VJUVZ4MUJDYXREQ2g0RnZENFlzWm4wX3pYaXROdndNR2hPcm9UcVJxM1pFUjJxejBwQzRxU1d4NXhIMkJUNERLUFlPOWhWU08waEhmR21IUjg5b1pJRGF4YzlTd1Q5Vlc?oc=5",
-      "domain": "Fastmarkets",
-      "topic": "Palm oil",
-      "seendate": "20261013T070000Z"
+      "seendate": "20261215T080000Z"
     }
   ],
   "alerts": []
