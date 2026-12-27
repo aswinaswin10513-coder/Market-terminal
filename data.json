@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T17:54:18.756193+00:00",
+  "updated": "2026-12-27T08:03:44.066818+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 178.0805,
-      "change_pct": -0.96,
+      "nav": null,
+      "change_pct": null,
       "alert": false
     },
     {
@@ -31,25 +31,18 @@
   "commodities": [],
   "news": [
     {
+      "title": "Cement makers ramp up capacity as slower growth, fuel costs squeeze margins - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSXYxU3ZUbDNqMUJWYzBaaG8yVHdYTkFSTmhlT1l2OWpaVEFRVC1NRDR3c05yQUlZTWpKV0EyUUpYdXR2dmtxTXZ3TTBfbERmeS0yWGtnNkJIeXFnRjRMMC1ySFZCQUc3VkVNMjVRN0tsYWpEd0hIY1RUZl9iRmRaZzBsOFFFcGtDTVZNUDV1TlhaV3Jfdl9SQmVPOW1PM2RnTXdOX2VTQ2NabFk2TjFCcmtUaEtEWEN1di1iRGpvdTFRd3h0ZTNnZEdfeS1qZFVubGZQTC1EWi1TUm43eHd3V3ppY1dydDl3ZU8yZmJTYmbSAfYBQVVfeXFMTVJUVEE5dmZJbnNGQnZvZ05EUmFBR3ZUdDI1bjBzcjNVTnNyU295TGNrQjBDdHdROUpQcHNpanRtMTBXUkdEWnFTOHNJWDVIN2pobThPM3VOY0ZMQ3dIejQ1X0NPYm91R1BkSHRmUWI0aWMzbk5GMXY2NVQwUVFZQjdUWndDSFNGa3dlZmxqVkptNVQ5ekNYY1FrbWxsZTFzclRRTzZtWlZxams5ZEpSdEVSaTA0cGFFV25taTRGV2xzTFVBWjlBV1JTUzEzMm8ya0tGMUtSV0hXZGlUcFNNQ2tESERMbFV5eXlLa0QxZjdqZFYyY0t3?oc=5",
+      "domain": "The Economic Times",
+      "topic": "Fuel",
+      "seendate": "20261227T052422Z"
+    },
+    {
       "title": "Petrol prices fall 6.9%, diesel 3.27% in Delhi over five years, says Hardeep Puri - ET Auto",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWVJkUmR0VWU2MGo1ZXd1UHFwVHdoMXo2eW03SHp0ZGYtMUd4a0UtX1hTWTJUNTFPZWlVaUdrdk5YX1hKWk1DZlBaa05hWmtYM1ZuVVdfU2dxTGtOWG5xc2RzbUczQU1zZktyM3J4QTRBb3drcG5lNnZpVXE5QzRHa2RISy13LU5ZWmlQSGVfeE1fdlRyT1hpY2dDekNzUGg4V2JILUtLOG5Ta18zaHZKbmNTVlBwRWhqaTh4THhod0ZuOC1JU1dVRHdlZnFmcG94cGxWM0NBcWt2NUJmSWpOZ1l30gHnAUFVX3lxTE9zSTR0UlZSVEdZcWdBajY4b0F1VkFiOHF3ZTZOQzlGLVF0bF9kcGpkdU9MeHZDS1ZtdXdSR2FyRGRGd0RHRmVQaEU1U1U1akF1M2FucVByTk9mbVV4cVZwbGJ5bjNsVnEwQUo3TVRELS11clZsdTFqeE5CZDRkaFkyVThlSFg4S01zamcwY2plSjlmTUUzSElVWmNXWll3S09oUXYwcnBBQ2J2LUFHQnpmM0dLT0Q0bExEZ3pDOVdsZmFJMThsS0VVemJPWkM4VnhmQVBDMlNLYVBiakdfNUJYMGFBd0pSTQ?oc=5",
       "domain": "ET Auto",
       "topic": "Fuel",
       "seendate": "20261226T112541Z"
-    },
-    {
-      "title": "Petrol cars now account for just half of India's car market: How buyers are changing their fuel preferences - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPS1FSdmUxWEYtNnBOMnpvX0ZWc25PS1k2RmlDd2RaVXA0TUwydDVUdzRWVkVYR1dYU3RYTG8zUEhiQWktZ3h4SHBXVHlpc1lzb25WdEtCclVVVjU2b3BMZ2tSX3hFVUpjWkV6eUs2cDVBTDY0bnkwYVR5aVdtaHdsYkxGeUpuS3B2Q3c2b3pGQ2ZubkhRMFhYNnItaHYtbzJBSVllSFhnZmpkclc3X0txTE5mT2dFTHEwcUI1dUJ6MUxUemZNOG9qQ3ZTeGRhczBpZmJhOWw2NktuVWVJamRGbzI0dW1jRWtETUdDSFhRWGhvcTQ2YzJ5X0tkZlBCc3dpZXBIbDdKODlNN2VxdE1v?oc=5",
-      "domain": "Business Today",
-      "topic": "Fuel",
-      "seendate": "20261226T073043Z"
-    },
-    {
-      "title": "Petrol, Diesel Rates Today: Check Whats Happening in Major Cities - Dynamite News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QNWxKY2s2VjNzNnBxNUtfU1dtZHhCaGpnelplcmdwSHF0N1NMcVBNQ1JCNGdtYUFHaWNIYnVCR1RxVU9jOTRlQlUxb0lscC00cHhxZlVFTjAwUHFXekp3c2taajk4eHNaX2xvVWRyVTFUZVVrLXVPYkV30gF_QVVfeXFMT0NZZGdLUGg3N2tHeGNjSVdfOHZBQXVzNWR5RGp3YVI3dkhjNGdET04wQU1pTGtGb0gtMEU0YXh0UmExSWRxc1VjSU5IbVVXTEJsTlZZNTRHMzVXYmxDd2U2WlIwdHMwMW1STmpMWXFvSlRYMW41UEhvSGpNMWM2SQ?oc=5",
-      "domain": "Dynamite News",
-      "topic": "Fuel",
-      "seendate": "20261226T044943Z"
     },
     {
       "title": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention - Livemint",
@@ -85,6 +78,13 @@
       "domain": "IntelliNews",
       "topic": "Edible oil",
       "seendate": "20261224T122950Z"
+    },
+    {
+      "title": "PSU oil firms suffer Rs 88,153 crore losses in 8 months, limiting scope for petrol, diesel price cuts: Govt - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTldKd3hDOW1FSF9wWDVsTzNNT0s3djVkdFF1dlJZSGVEMk5Mc1RicGJhUnRQamRYUDNianNkMVlHbmRaMjJwN3U1SXhpckhxMGg5V1B3QnRGRG5hMlo4THN0ckQ2MURGN0FaMjdjdDVDUmVrVU1hYl9zYjEyOG80OFVxNFcteHEtQWFOdTQyZlZWaTZFT3hpN1JVU3JrWmZxbjI4Mk1kZ1J5dTVwbGtsUjA5cVB1YTBya3N5c2lRbzMwUVFaZGh1R3E0SnJoT21sTjhHQzdIMTAxYnVqVmliaE1tUXlJTDF3VWFz?oc=5",
+      "domain": "ANI News",
+      "topic": "Fuel",
+      "seendate": "20261224T104500Z"
     },
     {
       "title": "Argentina Replaces Black Sea as India’s Top Sunflower Oil Supplier - ChemAnalyst",
@@ -178,13 +178,6 @@
       "seendate": "20261222T060912Z"
     },
     {
-      "title": "India’s customs tariff value revision may boost crude palm oil imports - УкрАгроКонсалт",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXpVaFRIaGx4Y0lSdkY0MlhBUEgwSElCSjRROENZcTk2elNmQ2FpTnEzNG9lclRvblRIN0VzQmNPdW1yaTAtVTY5OXBpUWxudS1ZNGdTY1JrUUpNVy1QN29YZUhJMXVUTHdNbk1GN0UtTDItUmI4Ukl6WGRDSlRyeGZnQjdQczQxaEFPRTZjS25uS21NdkdzQXFWQnZjd0RmWXdQUnRKT0s?oc=5",
-      "domain": "УкрАгроКонсалт",
-      "topic": "Palm oil",
-      "seendate": "20261221T091017Z"
-    },
-    {
       "title": "DEPARTMENT OF AGRICULTURE LAUNCHES MEGA OIL PALM PLANTATION DRIVE AT CHUMOUKEDIMA - DIPR Nagaland",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSm9BclpkQWpOQm1nUnVVa293SXlDeUhrcFl5QzhvWE45dHN6MFFrX3ZNUTRoZHBiU0tPVFVSQVdYOTZFdGREZEhnXzRucVJoY19EVU5sdWpYR0pzRWMzTmJGbVJBWS1QQzMwUWxvR21oUVdqZ1B4bmJ6Nmk4WFhsZjU2WG82bEhHcXJOUnR1S09WU28wVktyNjNHZ3laT2ZHalNia3ROUHFXUndrUkE?oc=5",
       "domain": "DIPR Nagaland",
@@ -225,6 +218,13 @@
       "domain": "CMB News",
       "topic": "Edible oil",
       "seendate": "20261201T070236Z"
+    },
+    {
+      "title": "Palm Oil Glut Lures Indian Buyers as Price Gap to Rivals Widens - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3ZIc29lLWMxLURTSTVSc2F0Y1lmLTVkaHRVbXR0aE9wLTZEVGJTbnpxY0lXN1FRTlN0bWprRXN6bUlKeFg3N3RQckZWZ19fVjl5SE1USHdvNmNZbEt2dVBWM0ZqUzducmRmOFNhRVRaSkttMGgzNXM1UTlMT3c5UmdON29LRTJmbWJwUUNqdTBVMlZYN2tiRWVsQmhFcERPSzF1WG5TcGUwUTU2MDNpSmMyWjg?oc=5",
+      "domain": "Bloomberg.com",
+      "topic": "Palm oil",
+      "seendate": "20261022T070000Z"
     }
   ],
   "alerts": []
