@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:13:26.025528+00:00",
+  "updated": "2026-12-28T23:09:41.778562+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
@@ -9,8 +9,8 @@
     },
     {
       "name": "Nippon India Gold Savings Fund Direct Growth",
-      "nav": null,
-      "change_pct": null,
+      "nav": 49.5402,
+      "change_pct": 1.13,
       "alert": false
     },
     {
@@ -23,13 +23,41 @@
   "market": [
     {
       "name": "USD / INR",
-      "price": 92.89,
-      "change_pct": 0.04,
+      "price": 93.5,
+      "change_pct": 0.66,
       "alert": false
     }
   ],
   "commodities": [],
   "news": [
+    {
+      "title": "PSU OMCs bear Rs 5,323 crore burden by limiting aviation fuel price hikes - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2kxazZUSmw2SkN3X2twRlFwc3RudDFZRTFVU01QeDhZTzVzellHWDhaVWg3d2NYd1lYdjdvMDRPeGZBMGE3OGpHU2VrT3ZqOVVPQkdFRDdIc2ViTDk1ckxlcDJsT211Q3puX0taVElzVm1KeVdINFVLYmlvaVFUdkhBVFhGc0NFRF9NUW5MZ0VSV0czbk1qMGtUTFlrX1FUQkt6aERiUVNRbHo3WUtRMUxrMDhJLVXSAbsBQVVfeXFMUENqNmNSZlI2R0NuS3gtTEtzaWFqYW94T0FBbDhSMTY5RGR5VEJJVE5idnh3X2ZydVEtTUd1emVjR2FHUGxHMEhWQUdzbG1fcnhIdW9EYUIyTkF2Sll2VFZaOGROUjlWNER2cFNQNXlBaGVYR2tRYU5TMEc1Mk5PWjlMV2x1T1hTLTl2MEIxMkZuY0RNZFl0dTdyNnlJeWdHbjZtbjd6S1hnellGd1g1YnpJRC10V2FzN001MA?oc=5",
+      "domain": "The Tribune",
+      "topic": "Fuel",
+      "seendate": "20261228T121732Z"
+    },
+    {
+      "title": "Oil companies absorb Rs 5,323 crore burden to shield airlines from ATF price hike: Centre - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS3YxdVE5WkppZExQQTNETG9naWVvNGNuRTN4VTMxenQwOFZQbnlhVUNYVW8zdkNuTDhtLWNvNlhSSURCRElvTWVBWmJTNjVUOGZfb3FRamF1UU1oNDgxUjJMZWZpY1htM0hKUTZwUmJQV0tWRms5V0lta2xndnVmUk55dTRvSzdvWjhWZnlRSHozaGVuTW1ZNnhXbnFUMUJuQU5SRGoxWV93ZmpIOWxKR0JGUWxlcE41eTcxdThvZnBCQVdRXzFabUx2MXJRaXg3Z3RqakJabVYtWFBTUjIwedIB5gFBVV95cUxPSGFSalN6Z1A4eW14NTJjWWlXbXRUR1VkYkR0eGRMN2N4Y05wVENyN2V6emxGaVV1Q0hPeVkzYXN3VHV6QXRObWUwY29HYUxJQzJkSDBkTlY2d253di1TRzVzR1czOGhTRzBWdXZObm1RSjJmZ0NRci16UTV0Qk9BbnJkY2NaTkF2ZHRDYUVCTWVya2dxYkktTGgzUnF0VG5PMEhBYWhYMVdXUGo1VVVCUWMzVTRsRENqTHlKZ0hOUGJaWkw0RExEZzdMcXNzanoxZ1lZRkJnaFRyUEJJN0lRUHFXMUg5Zw?oc=5",
+      "domain": "India Today",
+      "topic": "Fuel",
+      "seendate": "20261228T121617Z"
+    },
+    {
+      "title": "OMCs bore ₹5,323 crore burden to cap jet fuel price hikes during April-June: Govt - ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV05PeGJCR0xKaXM3Yk9oZEZxMzBVbXF0X01SU2YwbjJzOVVNaFlPQ2RGMDFaVlJGaENfZS1OeGNqZV9wWjZJbzZaRXNEQXNVOHpXTnplLVdwSFc2Mjc0SThhQU42ejVXaVFHdzk4VHU0TnVrNGNRcC1PNnpfNW4tZWJHTmxpcVZTcDhCS09tckpMTDNHX25lZTBNa1NIeV9nbzB3aEN1bHNYSC1nSjN6YjMwYnY0R2Z4TDBrdFh0R2JhZHEtWXhNWE1WVVpOQ1BqaUFIOURNZkVPLVV2aVB3a003RdIB6AFBVV95cUxPX21DbXA1bGZaWEt1Y0JQQ1JQSHNILWtoYmc4Si1VVGI0b3FpOGhRbUtiZXdDanZoNktKamx3eTJIcEZWdmN4SU5iUW55VGxXNmwxZFc3aVh4eWVkY0V0b002a0tsT3BfejYxN2dpUUF5RDhEaXcwV1VWSE81RHBkdGR5S0piWnUteC1OeGpWWjVwUHk5NDlYQW0xT1YwRTJZWVFzOEtTeHQ3a1JwSEtKRW9RWmNhMFUxakN0dU1PX1ZaTnZWLW1QRG1zVzAzRUJ6dEFFbDRQd1MwYkc3Tl9UbmY5cGRla3Br?oc=5",
+      "domain": "ET EnergyWorld",
+      "topic": "Fuel",
+      "seendate": "20261228T120500Z"
+    },
+    {
+      "title": "Nayara Energy Cuts Petrol Price by Rs. 5, Diesel by Rs. 3 - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFRZRFdEbFJhV20zWm1kaXZrZVNDLXg2Tkl6WW5DM0x5ZE43UzR2cFZJMXI2QnZPNXV4c29KVEplVllqU3BvTXB0UGtOeG04WDU0Q2NZREdKRWdLNUNtdGd5V2dDcmVGLWpucms4ckxDbEVQX1h4ZGQ4YVFMS2FNNDRDZFI5b1BKZWFmcks2R05EcEFSZVN0UnMtMlFCOW5NM3FHZDBLZ2JucXB3LWMxS0p6NlpNVVYwMzg5SDQtOERfQllPVmhwalFR?oc=5",
+      "domain": "Construction World",
+      "topic": "Fuel",
+      "seendate": "20261228T060805Z"
+    },
     {
       "title": "Sesame Prices Steady in India, 28 Dec 2026: EUR 1.62/kg FOB - CMB News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGM5eGxTd1JrdzVXSkp3cDJjYWEzVVFWTkl3YjVZQUdPdVRNeDFWTFQtTk9kR21MODEzeHBjNXNiYXE2WGdVdF9pWUI3bnFmNGNwMDA5aXU2LW11Q25ROXVLSXBFRjhYdldIR0hPS3ljd3FTTEswUlNWTF9pOXd6bXZqeEcwVlFQY084eDBB?oc=5",
@@ -45,25 +73,11 @@
       "seendate": "20261228T060316Z"
     },
     {
-      "title": "Cotton Prices Slip in India, 28 Dec 2026 - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXI2TWtjaHBURkVMeHdwLXQ4ZVlzdjJiRXlxaEI4aDlCdG1QR1BkSmdMSHppV2R0Vzg4TTNobEpUdVBscFR5RVh6by1QVkZCajhISnNPc1VMTDJ3dldOUXQ3REdBY2NNTWRKTEZvTGZuNDg0QXRReXhPWGlxN3d1R3c1TkVJenZSVEVmZGtjeWJFSlF5Q1p6YjFvU2JMX0k4YmduaWZMc2w?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261228T060131Z"
-    },
-    {
       "title": "Petrol, Diesel Rates Today: Any Surprise for Motorists? Check Latest Fuel Prices - Dynamite News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkZYWUtRd05mUjVobWFPM2lwWmFlT1A2SzNJNXRTSXZpdFRuUUpVQWZnUE9pVHBoTUFYa291TlgzRDBsbTNEbGNMN0JZTDUwZEZIUy1MV0U5eEVEYkcxa2NFQWZ6NzZwa3hOQWV0SGNVZjJnamxfcXMyNVpVUkZFaEhoTS0wVTI3WnfSAY8BQVVfeXFMTmlNVERiTzlrTHlZbWE0YkRVZmVIQm0xS1E1ekNsSzFGMDEzYXUwSl9ZTXQySktIa3F3NW5BcDZySnR0X2xrZUVRa19ad2JaQnhyWmUtRDBXRzg4dml3ZGF2MUpFVWozVkIyM3ZScWdReFVpdVZPeDFoT2VaSmM5SjFfR1NFamxwLXA0YUMtWmc?oc=5",
       "domain": "Dynamite News",
       "topic": "Fuel",
       "seendate": "20261228T034728Z"
-    },
-    {
-      "title": "Petrol prices fall 6.9%, diesel 3.27% in Delhi over five years, says Hardeep Puri - ET Auto",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWVJkUmR0VWU2MGo1ZXd1UHFwVHdoMXo2eW03SHp0ZGYtMUd4a0UtX1hTWTJUNTFPZWlVaUdrdk5YX1hKWk1DZlBaa05hWmtYM1ZuVVdfU2dxTGtOWG5xc2RzbUczQU1zZktyM3J4QTRBb3drcG5lNnZpVXE5QzRHa2RISy13LU5ZWmlQSGVfeE1fdlRyT1hpY2dDekNzUGg4V2JILUtLOG5Ta18zaHZKbmNTVlBwRWhqaTh4THhod0ZuOC1JU1dVRHdlZnFmcG94cGxWM0NBcWt2NUJmSWpOZ1l30gHnAUFVX3lxTE9zSTR0UlZSVEdZcWdBajY4b0F1VkFiOHF3ZTZOQzlGLVF0bF9kcGpkdU9MeHZDS1ZtdXdSR2FyRGRGd0RHRmVQaEU1U1U1akF1M2FucVByTk9mbVV4cVZwbGJ5bjNsVnEwQUo3TVRELS11clZsdTFqeE5CZDRkaFkyVThlSFg4S01zamcwY2plSjlmTUUzSElVWmNXWll3S09oUXYwcnBBQ2J2LUFHQnpmM0dLT0Q0bExEZ3pDOVdsZmFJMThsS0VVemJPWkM4VnhmQVBDMlNLYVBiakdfNUJYMGFBd0pSTQ?oc=5",
-      "domain": "ET Auto",
-      "topic": "Fuel",
-      "seendate": "20261226T112541Z"
     },
     {
       "title": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention - Livemint",
@@ -80,6 +94,13 @@
       "seendate": "20261225T063228Z"
     },
     {
+      "title": "Food inflation broadens as price pressures spread across states: RBI - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmF2MU1nd19FMmh4c0gxcEFvMkFIZ1dfVXRIeG1iYWVITU5Ub01rMWhNVnU0aUJXT2I2eExBMlA4eE9VUlRaajZiNWRzZmNvTDFPM3h4RWI0dGVFVnpaN1I5Z011WHl2TFhxYzVidWtVb0t5NVdtZjktYWRrdUEzLVJXWkJMTHAxdXNDT2dXN0tVUGFYTUJNVENFQWpRZjNSSHQ2bklpZXpGWVQwTldzeXppUExfX1JfN0tBNXR2X1Z1NVltVEJXcNIBzwFBVV95cUxNSFRtVDNZTWMzQ2pwNDNXYXZhTGhuWkdsSXNRbmJyaXUyVm5tdzRRT3daLTRhQzRaY3l2QzhGUFgtbWstdDJuOFB4QUZOaGhGQ2hYTk8yaTV1SENLOWdBblB2aEsyaEJRR3ZDNHFrUS1QMmZ3MG1WQnI0aXFZbkNueno4SllrSVR6ZTNtMjdEMUY3Wl9ldzlVV3ZWam4tZFMtam1yaVF6MC1kbGdtUXdWS0l6R0tuVG8xNkIzVUdZb1JRdEpJamdZNWNHU08zUVU?oc=5",
+      "domain": "The Hindu",
+      "topic": "Edible oil",
+      "seendate": "20261224T165049Z"
+    },
+    {
       "title": "Argentina Replaces Black Sea as India’s Top Sunflower Oil Supplier - ChemAnalyst",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTU9sZHViLU81UzJZazI2ZkZxZzJzVklrRTltLWhMb3JQVFRrdEJ2cnh3Rlg4VUFBSW5McDlJTm4xejd0T0tianZVYVU1X3RjRnJxVzdlYUNhdTFCaTNqODdRWm56Y0txVU5aa181bHFnLW10MlJ5QVBDT1g0WUV1aU1jb1hKSXhqSWJSemNGdkhnaklwaXg3ck04Mk9hRi1lUG9XdEVHV0hZRDgwaXNHTA?oc=5",
       "domain": "ChemAnalyst",
@@ -92,6 +113,13 @@
       "domain": "CarDekho",
       "topic": "Fuel",
       "seendate": "20261224T062400Z"
+    },
+    {
+      "title": "Staple shock: Sugar, cooking oils, onions turn costlier, squeeze Maharashtra household budgets - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeGxXaWx5Z2QzTUotWnNLb1kwVlZkQ0VBcFRJbV9QYkYwMFhOcnpiWW8tN1NuTXdhcGZiLW9BRlZnSTAyWnd6dFZZT2U1Y2d1Nk9GZFp6T1QyVHlQcUNPRTR0RHFTMkxVS2tLaWNmMVZBQkxMWlRYdVpIWFlLWHRORnhqT3doNDZfWnZQUjFQXzRHbk1kT3ZiZmwxWEVEYmRJQmFhV2NSRklCV21JdF8wV3pxcmJxNnMtRmJ1WV80WjRVdmVpaWRGNU9wQVJIR2xkVzVTYy12Yzl1OEoyWkl2QTkxSVBIN3RyYV9nQ1RKR3JfSFN40gH6AUFVX3lxTFBWSGhoTHZrWVJMX240U0FSeDBlM2RHZnV4LUk0RW5UNW1YOWpxUkp3Vm5SUG9hS0N1a3ZQRmJ1emdub0NoS0d5djJJYmRvSzF1aFpJazZ5ckFudGhkd0h6QWZ2Wm9yWld2N1dUUHJpeFR4c2NMVUlKTmdCUmRKdkFhNWVEcUZwcUNYekUtTFB6NTEzWDZXY3pFVXhHODFJVmRfdVpQYnNkVVE3Ujh6X2xqeklhdXYzckZnelNjNEU4MnJoOEZMRk1Xd2licVNXaXl0eTdGQk9MVDBjUGxtaGEyRzlhT2hiWVRROWpveFJqbDZ5b3NtYWVob2c?oc=5",
+      "domain": "The Times of India",
+      "topic": "Edible oil",
+      "seendate": "20261224T002600Z"
     },
     {
       "title": "IFBA urges Centre to curb misleading claims on 'No Palm Oil' food labels - Business Standard",
@@ -183,41 +211,6 @@
       "domain": "Maritime Gateway",
       "topic": "Edible oil",
       "seendate": "20261212T080000Z"
-    },
-    {
-      "title": "Sunflower Oil Price India, 1 Dec 2026: Firm vs Other Oils - CMB News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0ZXdWUwWXhQblVodjZRbE9WRlZwdXBGMWZCTm1tRUJGam5ZRzVMOTBKWDJzS25qQlNVNFNvTnctbjYzbU8xdXZ5bFY2Zzk5M05BNURuZlFNTVdPbnp4UEpOaENxeEIwVUtsa18tbHdOMFJCbUNqVU9qbTRWc1FnZ0ZpTmExbElaUnlLag?oc=5",
-      "domain": "CMB News",
-      "topic": "Edible oil",
-      "seendate": "20261201T080000Z"
-    },
-    {
-      "title": "Airfares May Get Cheaper As Jet Fuel Price Reduced By 17% - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0ZoTXNFVWJLR2JucXpjTWFfb1V2S0NrQnJxT0JTcUdYU2YyM0puUkE1endIeG42MVFtOHpqb3I5T3lscG9TbzExZnVLN3VDMEJPLTgwdEdmWjhZVXBvajhYM2RFWXVETk5GTkU4SklESUpNQU9sUFNtbTB2ZmVBM1l6aFBmeUxkUHRwa0U1TjlzbG9DbXM2ZGdhc2xEZ9IBpgFBVV95cUxOZEI1VG9KN0FvbUs5M2R2RklhMVdLR3RfcnhuOUJpWnBSSFdfdFd0N0RraGR1a2xFd0dETlVyYmc1bTV5cVV3TUhpbDg2Q2VZVmI1bHl2OG11XzNSM3lZdmpCekZubGVfcEJZYnZpa0lrMC1pX2dZN0p1SDFWUUdMeHQzM0x6Q0lENjRwdW9SQkNkTGdwYjVDVVdWWE5tdTRUWkxUN1dn?oc=5",
-      "domain": "NDTV",
-      "topic": "Fuel",
-      "seendate": "20261201T080000Z"
-    },
-    {
-      "title": "India may have passed worst of fuel-price crisis, says Indian Oil chief; OMCs remain under financial stress - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR29xX0NSRXBVcnY4X0h1OVAtYS0tMGhyUlVrNHd2MmJVME4zYU05b3VlUC00UEptZGM5elJCa29paVNXYVJ2NXVPZFd0a2ZNcl9DX3lPZHE4Y3ZiWmtvRHRKYlZjYUFSYWx5bXNSZV9xcFBGNmdvUXBuRV9tbkZDQ3RZbU9ZUGhwdGhtTFduaHRobHVwa2lYV1RVQ1VWT21vOHZ6bGc2TnpidGZZcUkwMkU2N2lKZVJmTXlHV2t0M0JFOTMxQnlvMnplb2VJYXJySW9yNFVjdUxRVlpLSC1tUTVUa1pFS2o1Y2FZ0gH4AUFVX3lxTE83dTRYV0gyMDhKcE1CYzJScVVTa2F4cXNmd21aQUZubS1OcHZkWHhLX3loSldiWGlPLVRfdUJWU3dfMVd6NlpvQTFuN1dGZENaMFhiX2dfdFRxRmJBNXNHbXJob2d5ZmRTdkF2MmdqSTdNMTcwODNkOVFUNklpR25wUk54YUNzT0Y2SXBrakxuNTZUM0Fka0dsN0NmOE52RzBZZFFRV1pBNVRBTmctTjZFTnNid1kyLTlLQWI1YmhUZi13MFlMV3BfQWtjMWdXbnRmc3YyUnhZeDdYMXljSER1X1pFbmlVTG1VNEE2eFZvUHBMY3BSZWdF?oc=5",
-      "domain": "Fortune India",
-      "topic": "Fuel",
-      "seendate": "20261128T080000Z"
-    },
-    {
-      "title": "Petrol price in India cheaper than US, UAE, China, Canada: Global average petrol rate is Rs 150, diesel Rs - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTDlxUzFpQmtCZXlOdG5fNjBMVEVfSXRqMnlDR1VMUnVTZFZjR3p4U0k1enlnbnAxS3MwMmtfSWU5dWZIbmJwbVhHcUZka2JvZ0FuOG5zNE5heFdWM2VSSXpvRFlRREVxcHdRRVBVZzdNUndGcjFZakNlcUxidFowdHVJT2RMVjZwenp5eGhXSHlrWmdOZnpBZzdUVkFrUXVfcW5jYm93djRBWFY1bFhfWkNGN3NlYlFacUw1VTFfaHdhT3F2NmJQYzBTdDdyOXlybG9GemtYTGpCX2R2bWRCanZRa0ZQZDNEM1lvS1daNThLS1FuMVJiVlkxbm05eFBhemltSUlWUjRMdHJJYnMyYnd1b3RpQdIBmwJBVV95cUxQZ3BfSmpGSWtfc002eE4yYm54ejVrRnVVY3NHbDJBckJVa2MzUjVBd1RrZWlxdkNEN1A4d25jV3VCaDFhckd2Y1NrU0l6WjN6azdnYWdUeXBRNUI0aXRVT0tNTEJsTVFKWXJrYW14bjlZNERNektKcFJQcVRoNGxMS1l6NnpzZU81UUFzSVJWNTdYTHVWRmR1NjdmejJjWHhiX2IzQ3pfQWdaWW54ODFUcHhldmIwRXgzZ3IzRkdEenRIMnZVVVBkeFFDa1lMQktJdy1uZVF3QW5zbUROSnNUV1ZmSkM4ZkhweG1oblBUUGxjVnpaZFlqaUlWd3I0MFFsSHhudHRNdjgwZk1zbU04RThuQTc0SnhrVWpB?oc=5",
-      "domain": "The Economic Times",
-      "topic": "Fuel",
-      "seendate": "20261030T070000Z"
-    },
-    {
-      "title": "India cuts edible oil import duty to lower prices ahead of festivals - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUVVRjViazBlTGt2c1RDV2M2UVhGajQ3S2w4eTJBNHNtNllBWUNMYUtVdlEwZS1EbDJQMmxxYkV4TklIanpCZldKcXhrU042U1NqblFvcW11U0xUVzJPdDExV0xadThIVzM5VHMtMEcydTlvSy1OdHEyQWF6aUR5MzB1Vng4Yk1VTGxIRTI3clppMVF2d2hqaDhNZTBlSXJ2OWc?oc=5",
-      "domain": "Reuters",
-      "topic": "Edible oil",
-      "seendate": "20260923T070000Z"
     }
   ],
   "alerts": []
