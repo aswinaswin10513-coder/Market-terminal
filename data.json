@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T08:54:45.422052+00:00",
+  "updated": "2026-12-30T20:00:25.531520+00:00",
   "funds": [
     {
       "name": "UTI Nifty 50 Index Fund Direct Growth",
-      "nav": 178.0805,
-      "change_pct": -0.96,
+      "nav": null,
+      "change_pct": null,
       "alert": false
     },
     {
@@ -23,13 +23,34 @@
   "market": [
     {
       "name": "USD / INR",
-      "price": 93.58,
-      "change_pct": 0.09,
+      "price": 93.68,
+      "change_pct": 0.11,
       "alert": false
     }
   ],
   "commodities": [],
   "news": [
+    {
+      "title": "January Cement Price Hikes Face Resistance amid Fuel Costs - Construction World",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1BteVJGV3JjbzN1TkphT0NpNlBhdk5NMUNRVnVISVBncTBnM0ljN0RsSjBlVFBMcTVnaV9KYWo3eGhDOHdKLVNuNk1UbzhEZnVMQ3JPandmZmVCZ1VXUnJqenUtVDN6NDZUUTdiNFNuZy0zUU5NS0lHQ2dZTTdiNUczZFlvMkk4TE5DX3lHMDB4blBzdGxueWlJTVYxdkVsTmFadWVGWFNxSlYzemtn?oc=5",
+      "domain": "Construction World",
+      "topic": "Fuel",
+      "seendate": "20261230T123640Z"
+    },
+    {
+      "title": "Retail food prices: Onion and tomato ease sharply, but rice, pulses and edible oils remain costlier year-on-year - AgroSpectrum India",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMWRPRVVmT0h6dE1uZXdSYXJ3MFRmdVE1OFZmb0I4eUMxNXRJMUNwTk9xVkU0Z3JDSFN3Q0dwb3JsaEZBUWRqamx2R1M5bXZzYUItRlF5M0Z2TkNCdERLUnpSM2pkaDdZZml5Z202NE9SbndGWElydWNOdHlYZHJFYU5mUUdZTmhjenRNTVpOclNmc3lBaENqVV9HcTdlZ3FPT3NxQnJUZHJyRmdaa2k2NEVhZGUtaEpDOHJHMEZVOWNCOHJ3REdrTk44UElJdXg1VmZqX3JUT05sRk8wdy1jUVVTWjBNVkl0cHc5VGhEMEs?oc=5",
+      "domain": "AgroSpectrum India",
+      "topic": "Edible oil",
+      "seendate": "20261230T121134Z"
+    },
+    {
+      "title": "India’s Edible Oil Sector Eyes Balanced 2027 Growth After Record 2026 Imports - India Education Diary",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUZ1TXIyVWZHdDRCUGRRa2JrcGU2OVhoQVpJNkJDWVY3bkZvTWdsRGNtcXk1d09raGhuMGpFbWs0Um1IczRzQ1VHRmdpMklNc0UydzRxUVNpZUxGWW1SaGllVzVLMWE2aS0xSWVSYXFHVzl4Q0lYb215UXVPV2hVM0dYV2JlMlpnUEVhZjNfWk14bm9YREZoc1JRd3dGZGNDMGNuX0ZjNC1faTFQ?oc=5",
+      "domain": "India Education Diary",
+      "topic": "Edible oil",
+      "seendate": "20261230T094335Z"
+    },
     {
       "title": "Rs 74,000-cr silent bill squeezes India's oil companies - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcnE5SVhxRlVRLXA4eUxWOEN2aEJjZmstYW9nbzMwZmJXUTlMOUZrM1JmSkQzSDZxQmQ4Sk5rX3lteURQYXdLd0x1b21VS1Z4cTVoUW52d0JhSzBER2V0NHZUTFJmVmxNTTZqRlpCWXdsdWtSQlIyU3F5Ymc4ODJNYVdORjRJal9tVk5zRDllTWpWZC1JSDVQZ0VjdnRpaTdEMHo5eHRLMmsxajFKdVYtcnBMX0pVUzdPRVFUSDNpTWpxVUtfMXctSnJ4cUE4ZlhOUGUwZnVaU253YUdtbmt2Zkt3QnlVdTBudkdIRHZLWlVIelJOVklkQUpRVGoxOGY1S1B1cE93WkdURF8yeGhxdzVkRnBLNG1KVzQ3TlVfMGNtQmQ1WkpoOEMwa0EtWWJiZUQ40gG4AkFVX3lxTE9VZ2duMG4tLUFZVjkxQXRGbjd1RU9WUHhRbklwVTRGSktHQkNPS1dyem5YaU56OS1iYjZ3Z2lLay1vTVI1UVhsM1N1VmRLSm5XZUdfdDdqZy1oWHFQeEVnXzFfRWYwa1lDR1MyU1JqRXpXVG50ZEVqcjFfekkzU3lCQXI4LVRRODVURGZfU01vRFpaSFdVa2JLZDZWVnJkcU9CaXpPaV9ydndCSFFQLXk4cktyUWNhcVRoYjF2ejRPYWJzZFBNenU1SThUR0pUNndxNWhpWnNJS0xOWHVvbHFtYzFaanQxQVZMQV9abXBycG1KQjd4dVk2enFTUVFVV0VWZzNaU3Bydk8tQ0Rta3dSUjU5LXhvWURxelRraVlfSFhhdHh1c0l2V2NRTm40cHBYazJIZ0Z5dw?oc=5",
@@ -46,24 +67,10 @@
     },
     {
       "title": "Petrol and diesel prices today in Hyderabad, Delhi, Chennai and Mumbai on 30 Dec 2026 - The Hans India",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0kza2JjclE2bVpremVWSWp4Smd3MU1PQ21KYVBLQXZtLWVSMlpOQ21idVZrVk1LODAtUnB1LXBydVM0WXB0NFAwaFdHck8yTUF1X2NMWDAxVWFMdlFTcWswZTAxbksxbUJBME5TMV9aRTZRUmtCRTE1YlNrZ0N3dktad0xYeHFBdDg4WV9YZWJzNThxcmw1cEhsREFSU1NVSTlJYnFZZmNhcHMwSUxGcE1Qb19kcXc1TF8tRjJiSXNaMXNBcEp3dtIBzgFBVV95cUxPS1JadThWSzZtUjB1WTFkUHNVWlNaSGk2SkZDWlVRV3h5Mmw0WV9vVDIwVU4wZWFibWdjMXNST3c5X1VHU0gtUlh1WnVLdmNEZU9nZUdpNFN3N1pCXzFyU05aVERSaEpSeDRmenZma0g3MElaalY0M2ZTbFhaUHJjUlc2UmVsMm5ha2RTUndORWR6dUp2MnFqa0VONmVCUHhTbkFKdGVIREUyMGY2TUh4Tl9ZWnllM3hoMkw1eWJrY0wtWTF6LWJmLVRSeDZiZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0kza2JjclE2bVpremVWSWp4Smd3MU1PQ21KYVBLQXZtLWVSMlpOQ21idVZrVk1LODAtUnB1LXBydVM0WXB0NFAwaFdHck8yTUF1X2NMWDAxVWFMdlFTcWswZTAxbksxbUJBME5TMV9aRTZRUmtCRTE1YlNrZ0N3dktad0xYeHFBdDg4WV9YZWJzNThxcmw1cEhsREFSU1NVSTlJYnFZZmNhcHMwSUxGcE1Qb19kcXc1TF8tRjJiSXNaMXNBcEp3dg?oc=5",
       "domain": "The Hans India",
       "topic": "Fuel",
       "seendate": "20261230T050825Z"
-    },
-    {
-      "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONURPMWE1dnpYdlV4MEtabHM0UnM0ZDJiOTlGZHJLR09BZEswRWZqbzlEb2szQkllNzRxWmlHRkZILW92YkQ1NThzYnJJODlQbzdnQzJGUTNLY2dMajloRERkelhvYVA2UTNhMVBRR19HS0NhUVlBTnQwMDV3Um9uX0pjUHlBVUpocUs0cjV3LTRMdWg2SkFpZjQ2MFpUdElYLUJZSUdORDdVQdIBrwFBVV95cUxQLXZyU2dfdDIyU2ZqRThiY2V6dEt2Q2Y5Y2ZYcEFNRi14dXB3Q1ZPV0VGcURBSS13a19fdU5ad2NTV01Fc1dxSUFqSnFHRGNDNW00d1ROaHpIU3h2djIzdmV6SDNDemYxZC1uMG4zRnVqV1Npc0U1NUxjeTNyb3VjWEdtY3RQWUNDRU5wUndPQ0dQd3RBTVZIbEItWXBnQnJxY1dNdG5UZmhoYV8yZTZJ?oc=5",
-      "domain": "Crude Oil Prices Today | OilPrice.com",
-      "topic": "Fuel",
-      "seendate": "20261229T210000Z"
-    },
-    {
-      "title": "Petrol Diesel Price Today: Check Latest Rates Before You Refuel - Dynamite News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXdUZms3RlJNdVZ1WE56VllhaERKS0hEQTlqNWdVcHkxSVd2d2Z3TGhMU2dRbFM4Ym5mdUFDYlRPTl93d2xRdjRZYXljcVZocEgtaHhVbm5zMzNKbTlFUlJXRWxJOHNLN2d3OWpaS3dqMzV6c21WUk1sZmtUMUNENk9BWGV6aEZBQkFURHBqazVES1lDLXdhUjFtY29HWDlR0gGmAUFVX3lxTE9MejlEVHpyckpuN3hBejFFZmFpbE53U2FabEgwQ0xiWms1ZFVvNUJLUEhtWXk1MWhOS3Awc1pLdGxfMzFqS1dseHBuaUtLVFZTUWZlVTVWYVQzUEdoQl9ieDNVREx6QzNNbzBuQ3JvTlFVY0lXVnE4VU9CeWJxV243T0JNSXlsUHV3LWpoMzZmWU5FRWx0cGQ3b0JjNE10NjBjN1J5MFE?oc=5",
-      "domain": "Dynamite News",
-      "topic": "Fuel",
-      "seendate": "20261229T032221Z"
     },
     {
       "title": "Oil firms absorbed Rs 5,323 cr to limit aviation fuel price hikes—govt; Rs 10,000 cr fund unused - ThePrint",
@@ -101,13 +108,6 @@
       "seendate": "20261228T060316Z"
     },
     {
-      "title": "IFBA Seeks Regulatory Clarity on ‘No Palm Oil’ Claims - NUFFOODS Spectrum",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXlKdVVHa25iYTc0a3h2ZzlNTGQ0UTJ3WVRXd1k2S0xkUFYySmViRnM0NUJvUGlYUVVUNmRXY1F1em9SVExIUDhkemRIUS1qU09SQXVhOXM1eDlfM2EtelpES09XTmZPZHlHazAwVmpsMHZYTFlob3FSZTBiNFR5QXRNdG1FLUdrLUNVMWMxN212elJsQ081aEdQTUhIQQ?oc=5",
-      "domain": "NUFFOODS Spectrum",
-      "topic": "Palm oil",
-      "seendate": "20261227T183000Z"
-    },
-    {
       "title": "From Plantation to Plate: Lessons from Regional Palm Oil Value Chains - orfonline.org",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTndVWV9xLTdfVlRTa1pCaUZCbXM4NXA5bWQxSzN0NXNRLWZoQWZoTExJUm5rYnlQa2gzZThFMmZHTkNtZWRqbE43bXNJZW1MeF9TcFE5TnZoRGRuOUtvSENsUmQzYTFJU21hbHV6NVVEc0F6bWpDd1ZaOS1ma09OQ01TaENTek11MFZfbXE3dVhHYk8tOE5jZ2VuUkIwQ1NhMnNqUlJwTVZnMzA?oc=5",
       "domain": "orfonline.org",
@@ -136,6 +136,13 @@
       "seendate": "20261223T152657Z"
     },
     {
+      "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3 - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObng5cHAzOE0wN1FhNGljSFFmbkRVbEw0Nzk4TS1vNkktOWVIbjRCSUkzYTZua1RDWEt2dUg0dVlwYVNHTENXRHBzdFdiM2xrOGZqWFp1dHQtVTQyUk1nZklUb054Qm55c1hyREQ2Y2JSWmpPQzFBT2pvTVgyNEJDbEJNZ3lIUlRCSk1nNDVLSXFUWnBMMU5ZWHBGZnVlOGhpNXRPT0gweTRxUUlRRFgya9IBtwFBVV95cUxObGk4NS1LVGxNeDdsUEdpajdrcnhIRGZSWW1XVTBiZU5MaE5LV2FaZEs3XzU4RmVBamN6ZlQxNWdBdmIwWXN1bkIwbEt5eThqSHJTelZuNk9CNjFIUE51bElrVUtsU0YtRUtTMm5MM2tEMktsZGJleE5RWDdBNHFpZE5nMnFrbW1ZYUFqN3dhdThtU0pzVTB5YXBYbi1wSU8yWDZRVW14V2RoRTBMT3VWWF96UmNjbzA?oc=5",
+      "domain": "The Hindu",
+      "topic": "Fuel",
+      "seendate": "20261223T033518Z"
+    },
+    {
       "title": "Nayara Energy cuts petrol price by Rs 5, diesel by Rs 3 per litre - The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcm1ReDBkbmlMcmNob1gxUEV3dEFPUGFnWVozNFpaX1A4N3dDYzhDbE1MNC1ldkNVbWpMS2JaUEc5TE1JZXJzaGFxc0lxc05zb2w3T0tEOVJXSFpsOHBvbkJaZEpYTjlMR29jQ3hLSFViNE8xQ3dIVkpPckRIUUtBVDgwb1RYREIta25nNml3WkhwLXZIUHBIczBtZlFXWVlRbFlJRmFoLWkwbmJxd2trdWpxMzNGS3ZaYUlzQm9OTnFQSHRpaE1GRUFCTTNrcDR3bVHSAdgBQVVfeXFMTmJoYjZOSkRlSXJjYll3Rzl1VzQ5RHZXX3VlS05jVU5FcWNyaHVEYUV5dU1PSUxNRE5wN3JkdTRMNm9Sa184aVU3RTZyQjZSWWxPNG5rVG81ejgtOHNpcVJjTk44SXRpWFQ3WVJybVRHQnBPUTYxdHlRdVROZE05VlcwOXB6YlVSN2hUcFZmSkpIc29iSmN1ZmQ3eWk4MFZoTXZLY3BrQ0dSZ3p1UThiWG01b3NfRC1aeUQ5R3NFQ041LXlhVXFQVmdfbURfRWpZNTg2ZmZybGpu?oc=5",
       "domain": "The Indian Express",
@@ -143,11 +150,11 @@
       "seendate": "20261223T025303Z"
     },
     {
-      "title": "Edible oil import bill jumps 24% in a year of volatility; the road ahead for 2027 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYXQxNjBDb0JIVTktdDFxOTV2SXY5Zzh1dzM2cWdzZFVrV2ttaXZ6Y0xhRnItVXZwVkhrWjlJVkUtNDdOVjZaTGhGV1NySHFHcVpGU3dvSnUteF9rczF4clA4VGlCcm9MTURfNldBOXJadlE4VGF1M3E0NGEteXc2UEgzWjFqSzBIV0JEbHQwTGVDa3NhQjhOOU4wOFA2YlFoZHZvTEJWN0hyV2VoeEJiVTUtYjdQRV9PZ2JSOGFpMzFVQ0tmclM1WG1kVEd1SE1TaHFWV1ZjdkhUS1FRN2s0eGpjZXBBYTRGMm40WGhiRkRBZ1ZQaF9jZm530gH_AUFVX3lxTE1FTDdsUm5PT2VOTTdZS0xudEJCTmZTUmFmT29QNXNib1VQaFhJaHdDVGxEYnROSzltNVF2RjFjTVRyMVhJejJqNE5wN042Nm5KTzFsYnlieUtUckcyTlBvYklRei0tQXQ2dkV6Sm1GemxpempnZjZnakJuSl9WaDV1MFFBTXRrcG1WRVN0TEJFZFJvNVJUckxVcmduSzZENEctZXFzZUZ5UTg5WUx6cl95eGxxa244eDh2NXdxUktXMFBHOFNzSWg4MGVzLUw0bThLVVZhX2MtMUJ1Ui1jNHZBZUxpVi1pVEpHcFJoczc3UU9fdmdRTXFkaFlPakU0UQ?oc=5",
-      "domain": "The Economic Times",
-      "topic": "Edible oil",
-      "seendate": "20261222T064606Z"
+      "title": "Another oil import is draining India's forex. But there's a plan to grow it - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3l1MUNkTG1iWWhRZk91eWk5V01HaTh4SXB6UkNPOGZjY2Z6V2tyeG5XTnBEMGpKRjF0RV9lazIzZC1QeFp6Z0JFQ1U5UDdKNG5yTjBRcmtoWS1xaGF0MnN6M3I5NXdsR2U0cDRNbjRSaF9reWVSOVZaOHQtS2liY3AtTVM5Ql83Y25xazVqNFUya1JwTFNaTG54YlVqbmtQTjVVNHRUUTJvR1VQNXZIZFJ6OGdwTWRmQXgxUkRJQWptZm1VRm1mWmZn0gHPAUFVX3lxTE5NU2hiaHUyTjBKVTA2ZTg2bHVsWGRvOEhhUDIzazlOd1dwYWtGR0czSHBiSUdoVmZNRVh6RjhrZlBxbWIyeUZqVUdwUzN1SEdoRTYyQWR6Mzg4VGtXRmZ1Mk9uQ1JhUWpHa05MTTZyX2NlM2gzb0xuS2pTdi1lTUhLSEpmZDUtRlBYc2kyc09sVERFZUJTZnlEdzFSc1ptbVBxQ0FYd0J0R2hSZ3dhSzY0NDh0MEtaM3Rkd1pTQnRvNE9ieEpjMGNpZERVXzZYSQ?oc=5",
+      "domain": "India Today",
+      "topic": "Palm oil",
+      "seendate": "20261221T080000Z"
     },
     {
       "title": "DEPARTMENT OF AGRICULTURE LAUNCHES MEGA OIL PALM PLANTATION DRIVE AT CHUMOUKEDIMA - DIPR Nagaland",
@@ -155,13 +162,6 @@
       "domain": "DIPR Nagaland",
       "topic": "Palm oil",
       "seendate": "20261221T080000Z"
-    },
-    {
-      "title": "Another oil import is draining India's forex. But there's a plan to grow it - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3l1MUNkTG1iWWhRZk91eWk5V01HaTh4SXB6UkNPOGZjY2Z6V2tyeG5XTnBEMGpKRjF0RV9lazIzZC1QeFp6Z0JFQ1U5UDdKNG5yTjBRcmtoWS1xaGF0MnN6M3I5NXdsR2U0cDRNbjRSaF9reWVSOVZaOHQtS2liY3AtTVM5Ql83Y25xazVqNFUya1JwTFNaTG54YlVqbmtQTjVVNHRUUTJvR1VQNXZIZFJ6OGdwTWRmQXgxUkRJQWptZm1VRm1mWmZn0gHPAUFVX3lxTE5NU2hiaHUyTjBKVTA2ZTg2bHVsWGRvOEhhUDIzazlOd1dwYWtGR0czSHBiSUdoVmZNRVh6RjhrZlBxbWIyeUZqVUdwUzN1SEdoRTYyQWR6Mzg4VGtXRmZ1Mk9uQ1JhUWpHa05MTTZyX2NlM2gzb0xuS2pTdi1lTUhLSEpmZDUtRlBYc2kyc09sVERFZUJTZnlEdzFSc1ptbVBxQ0FYd0J0R2hSZ3dhSzY0NDh0MEtaM3Rkd1pTQnRvNE9ieEpjMGNpZERVXzZYSQ?oc=5",
-      "domain": "India Today",
-      "topic": "Palm oil",
-      "seendate": "20261221T010000Z"
     },
     {
       "title": "From Food to Fuel: Indonesia’s Palm Oil Pivot and India’s Edible Oil Security - orfonline.org",
@@ -185,6 +185,13 @@
       "seendate": "20261215T080000Z"
     },
     {
+      "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXl0LVFoaktBYVJsT1lPLVRPZVBiVUcxOFZ5NnVPZHVyY2VBT1lDWEFhMDl0c3U1enZUV0pGWGp4em9Kc0pTdlF6Ry1rT2dQNTJIZVhaeGFfS1poYXYyRjNJb3A3RDR4YlFoSGloSmJQZXFWU21VSzZELXc3eFp5SFhRWEdyUDNBYlZGOWt0N0hMWjNTY3NjMjBDdXU4aFFDbTVhdzU3SEUybXpfUU1YUkNRVQ?oc=5",
+      "domain": "Bloomberg",
+      "topic": "Palm oil",
+      "seendate": "20261214T080000Z"
+    },
+    {
       "title": "Hormuz disruption raises costs for India’s edible oil and fertiliser imports - Maritime Gateway",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU0VydEJXOFhFeXYzdUFWS3IxYmoyYkIxTERobHFiQ1AyS1NQRFRJMG5lYk9Qdk9PZmEzbmtPVl9maUlUdE0wejZYd0kyMjhHVWJ2SDQ1UkpSaGNvSmxYV3FWTW5pQ2oxT0tNZmUtODFCZ2t2dUVoRnVVcjFsb1VzZGdXLVluNFY2VVMyTHdsZGFqbXZELThWdnhoZWkwamNKbHNSbjNkc3JaSU95?oc=5",
       "domain": "Maritime Gateway",
@@ -192,18 +199,18 @@
       "seendate": "20261212T080000Z"
     },
     {
+      "title": "FAO November Vegetable Oil Price Index 20% higher year-on-year - Oils & Fats International",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS09NbXl1QUtyMlZzU2NKd0wwVkhyTWNycjRGSlA0bk12THBsLUxjc1BnY3kxbFN4N3UzVElYUGdKVEpaWE9TVF9ESjNZWlJsUkxnYkJhVE1ja0ZCdklMcGYwN0xqcHhWZXFRQThrRUVXLXZyV3dlUG1uWE5Idm5LRTRPbzlUMEdoczJMWUxGbGhSaWtMWWNMaTRR?oc=5",
+      "domain": "Oils & Fats International",
+      "topic": "Edible oil",
+      "seendate": "20261210T080000Z"
+    },
+    {
       "title": "Sunflower oil retains its competitive advantages in India despite falling palm oil prices - УкрАгроКонсалт",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjMtTDRuNHdKenBNNXpJa0FWMHd3QURkRy00LTY5anV3aUhVVS1hY1E0ZUY3YnBsQ0Rfb2x5ZXBwbUVwYlV5VzVKZFIxMjdyekFBMzF0MU9zbjlVaEJ6ZEpVOFNxMzZ2NDNDUFB2STBmVHg1MjFNX05Qczl1WmZVeHdWZFlSUzd4aUNETVUydEphM0Y3RjVhVTdpeUI5VVhxeklUQXl6NENEdV9URndScWF3WGo3Z0ZmWDh2Y0JveUc3Q28?oc=5",
       "domain": "УкрАгроКонсалт",
       "topic": "Palm oil",
       "seendate": "20261209T080000Z"
-    },
-    {
-      "title": "Does Diwali actually move palm oil and soyoil demand? What the data shows - Fastmarkets",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzVieTljQ29GNVZETUNYeVVMaE1YNkNlY3I0NnBMSHlHSjJKajdOdDRhdG5CSXBpajJoQVRfdjdOMkNqZ1hyN0VJUVZ4MUJDYXREQ2g0RnZENFlzWm4wX3pYaXROdndNR2hPcm9UcVJxM1pFUjJxejBwQzRxU1d4NXhIMkJUNERLUFlPOWhWU08waEhmR21IUjg5b1pJRGF4YzlTd1Q5Vlc?oc=5",
-      "domain": "Fastmarkets",
-      "topic": "Edible oil",
-      "seendate": "20261013T070000Z"
     },
     {
       "title": "India cuts edible oil import duty to lower prices ahead of festivals - Reuters",
